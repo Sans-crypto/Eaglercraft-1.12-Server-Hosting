@@ -1,730 +1,139 @@
-[12:38:23] [Server thread/INFO]: Starting minecraft server version 1.12.2
-[12:38:23] [Server thread/INFO]: Loading properties
-[12:38:23] [Server thread/INFO]: Default game type: SURVIVAL
-[12:38:23] [Server thread/INFO]: This server is running Paper version git-Paper-1620 (MC: 1.12.2) (Implementing API version 1.12.2-R0.1-SNAPSHOT)
-[12:38:23] [Server thread/INFO]: Debug logging is disabled
-[12:38:23] [Server thread/INFO]: Server Ping Player Sample Count: 12
-[12:38:23] [Server thread/INFO]: Using 4 threads for Netty based IO
-[12:38:23] [Server thread/INFO]: Generating keypair
-[12:38:23] [Server thread/INFO]: Starting Minecraft server on *:25565
-[12:38:23] [Server thread/INFO]: Using epoll channel type
-[12:38:24] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
-[12:38:24] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[12:38:24] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
-[12:38:24] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[12:38:24] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
-[12:38:24] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
-[12:38:24] [Server thread/INFO]: Preparing level "world"
-[12:38:24] [Server thread/INFO]: -------- World Settings For [world] --------
-[12:38:24] [Server thread/INFO]: Mob Spawn Range: 4
-[12:38:24] [Server thread/INFO]: Cactus Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: Cane Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: Melon Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: Mushroom Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: Sapling Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: Wheat Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: NetherWart Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: Vine Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: Cocoa Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
-[12:38:24] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
-[12:38:24] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
-[12:38:24] [Server thread/INFO]: Random Lighting Updates: false
-[12:38:24] [Server thread/INFO]: Structure Info Saving: true
-[12:38:24] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
-[12:38:24] [Server thread/INFO]: Max TNT Explosions: 100
-[12:38:24] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[12:38:24] [Server thread/INFO]: View Distance: 5
-[12:38:24] [Server thread/INFO]: Item Despawn Rate: 6000
-[12:38:24] [Server thread/INFO]: Item Merge Radius: 2.5
-[12:38:24] [Server thread/INFO]: Arrow Despawn Rate: 1200
-[12:38:24] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[12:38:24] [Server thread/INFO]: Experience Merge Radius: 3.0
-[12:38:24] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
-[12:38:24] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
-[12:38:24] [Server thread/INFO]: -------- World Settings For [world_nether] --------
-[12:38:24] [Server thread/INFO]: Mob Spawn Range: 4
-[12:38:24] [Server thread/INFO]: Cactus Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: Cane Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: Melon Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: Mushroom Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: Sapling Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: Wheat Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: NetherWart Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: Vine Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: Cocoa Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
-[12:38:24] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
-[12:38:24] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
-[12:38:24] [Server thread/INFO]: Random Lighting Updates: false
-[12:38:24] [Server thread/INFO]: Structure Info Saving: true
-[12:38:24] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
-[12:38:24] [Server thread/INFO]: Max TNT Explosions: 100
-[12:38:24] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[12:38:24] [Server thread/INFO]: View Distance: 5
-[12:38:24] [Server thread/INFO]: Item Despawn Rate: 6000
-[12:38:24] [Server thread/INFO]: Item Merge Radius: 2.5
-[12:38:24] [Server thread/INFO]: Arrow Despawn Rate: 1200
-[12:38:24] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[12:38:24] [Server thread/INFO]: Experience Merge Radius: 3.0
-[12:38:24] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
-[12:38:24] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
-[12:38:24] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
-[12:38:24] [Server thread/INFO]: Mob Spawn Range: 4
-[12:38:24] [Server thread/INFO]: Cactus Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: Cane Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: Melon Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: Mushroom Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: Sapling Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: Wheat Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: NetherWart Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: Vine Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: Cocoa Growth Modifier: 100%
-[12:38:24] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
-[12:38:24] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
-[12:38:24] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
-[12:38:24] [Server thread/INFO]: Random Lighting Updates: false
-[12:38:24] [Server thread/INFO]: Structure Info Saving: true
-[12:38:24] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
-[12:38:24] [Server thread/INFO]: Max TNT Explosions: 100
-[12:38:24] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[12:38:24] [Server thread/INFO]: View Distance: 5
-[12:38:24] [Server thread/INFO]: Item Despawn Rate: 6000
-[12:38:24] [Server thread/INFO]: Item Merge Radius: 2.5
-[12:38:24] [Server thread/INFO]: Arrow Despawn Rate: 1200
-[12:38:24] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[12:38:24] [Server thread/INFO]: Experience Merge Radius: 3.0
-[12:38:24] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
-[12:38:24] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
-[12:38:24] [Server thread/INFO]: Preparing start region for level 0 (Seed: -3697982522966361062)
-[12:38:25] [Server thread/INFO]: Preparing start region for level 1 (Seed: -3697982522966361062)
-[12:38:25] [Server thread/INFO]: Preparing start region for level 2 (Seed: -3697982522966361062)
-[12:38:25] [Server thread/INFO]: Done (1.358s)! For help, type "help" or "?"
-[12:38:25] [Server thread/INFO]: Timings Reset
-[12:47:24] [User Authenticator #1/INFO]: UUID of player Killer_Nachos is a82b059f-5902-303b-9661-3093e5a9e4a8
-[12:47:24] [Server thread/INFO]: Killer_Nachos[/0:0:0:0:0:0:0:1%0:35990] logged in with entity id 66 at ([world]-205.5, 67.0, 250.5)
-[12:48:01] [User Authenticator #1/INFO]: UUID of player hi_ is 0de7a445-9f6f-32e5-b661-94c7daf64b40
-[12:48:01] [Server thread/INFO]: hi_[/0:0:0:0:0:0:0:1%0:36782] logged in with entity id 81 at ([world]-209.5, 66.0, 256.5)
-[12:54:14] [Server thread/INFO]: hi_ has made the advancement [Stone Age]
-[12:55:23] [Server thread/INFO]: hi_ has made the advancement [Getting an Upgrade]
-[12:57:45] [Async Chat Thread - #0/INFO]: <Killer_Nachos> 5
-[12:58:24] [Server thread/INFO]: Killer_Nachos has made the advancement [Sweet dreams]
-[12:58:24] [Server thread/INFO]: hi_ has made the advancement [Sweet dreams]
-[12:58:28] [User Authenticator #2/INFO]: UUID of player Nick is c6603e3d-fc3b-3ae8-800a-64a2b0cf9af0
-[12:58:28] [Server thread/INFO]: Nick[/0:0:0:0:0:0:0:1%0:57890] logged in with entity id 1068 at ([world]-213.5, 67.0, 258.5)
-[12:58:33] [Async Chat Thread - #0/INFO]: <Killer_Nachos> e
-[12:59:36] [Server thread/INFO]: Nick lost connection: Disconnected
-[12:59:36] [Server thread/INFO]: Nick left the game
-[13:02:10] [Server thread/INFO]: Killer_Nachos has made the advancement [Suit Up]
-[13:02:11] [Server thread/INFO]: Killer_Nachos has made the advancement [Acquire Hardware]
-[13:02:37] [Server thread/INFO]: hi_ has made the advancement [Suit Up]
-[13:03:30] [Server thread/INFO]: hi_ has made the advancement [A Seedy Place]
-[13:10:39] [Async Chat Thread - #1/INFO]: <Killer_Nachos> 55
-[13:16:16] [Server thread/INFO]: Killer_Nachos has made the advancement [Getting an Upgrade]
-[13:18:52] [Server thread/INFO]: hi_ has made the advancement [Acquire Hardware]
-[13:19:23] [Server thread/INFO]: hi_ has made the advancement [Hot Stuff]
-[13:21:10] [Server thread/INFO]: hi_ has made the advancement [Isn't It Iron Pick]
-[13:26:33] [Server thread/INFO]: Killer_Nachos lost connection: Disconnected
-[13:26:33] [Server thread/INFO]: Killer_Nachos left the game
-[13:27:25] [User Authenticator #3/INFO]: UUID of player Killer_Nachos is a82b059f-5902-303b-9661-3093e5a9e4a8
-[13:27:26] [Server thread/INFO]: Killer_Nachos[/0:0:0:0:0:0:0:1%0:50140] logged in with entity id 3171 at ([world]-437.9248535801264, 72.5625, 334.25695656650663)
-[13:30:33] [Server thread/INFO]: hi_ went up in flames
-[13:30:59] [Server thread/INFO]: hi_ lost connection: Disconnected
-[13:30:59] [Server thread/INFO]: hi_ left the game
-[13:31:33] [User Authenticator #4/INFO]: UUID of player Diddy_67 is 1f7aaf98-06ed-316f-8541-481324c41c81
-[13:31:34] [Server thread/INFO]: Diddy_67[/0:0:0:0:0:0:0:1%0:36780] logged in with entity id 3574 at ([world]-212.5, 67.0, 246.5)
-[13:31:55] [User Authenticator #4/INFO]: UUID of player hi_ is 0de7a445-9f6f-32e5-b661-94c7daf64b40
-[13:31:56] [Server thread/INFO]: hi_[/0:0:0:0:0:0:0:1%0:56544] logged in with entity id 3671 at ([world]-440.16426745762044, 74.92159999847412, 325.22401495949583)
-[13:32:05] [Async Chat Thread - #2/INFO]: <Diddy_67> hello?
-[13:32:59] [Async Chat Thread - #2/INFO]: <Killer_Nachos> who are you
-[13:33:11] [Async Chat Thread - #2/INFO]: <Diddy_67> Im Evan
-[13:33:35] [Async Chat Thread - #2/INFO]: <Killer_Nachos> sleep im carter come to the villlage
-[13:33:35] [Async Chat Thread - #2/INFO]: <hi_> -440, 72, 333
-[13:33:45] [Async Chat Thread - #2/INFO]: <Killer_Nachos> hi is nico
-[13:33:53] [Async Chat Thread - #2/INFO]: <Diddy_67> ok
-[13:35:48] [Async Chat Thread - #3/INFO]: <Diddy_67> here
-[13:36:00] [Async Chat Thread - #3/INFO]: <Killer_Nachos> come to big wood base
-[13:37:31] [Server thread/INFO]: Diddy_67 lost connection: Disconnected
-[13:37:31] [Server thread/INFO]: Diddy_67 left the game
-[13:39:31] [User Authenticator #5/INFO]: UUID of player Diddy_67 is 1f7aaf98-06ed-316f-8541-481324c41c81
-[13:39:31] [Server thread/INFO]: Diddy_67[/0:0:0:0:0:0:0:1%0:60028] logged in with entity id 4093 at ([world]-439.6062343855855, 72.0, 336.4706479953393)
-[13:39:45] [Async Chat Thread - #4/INFO]: <Killer_Nachos> we thought you left
-[13:39:48] [Async Chat Thread - #4/INFO]: <Diddy_67> It crashed
-[13:40:04] [Async Chat Thread - #4/INFO]: <Killer_Nachos> you have a bed
-[13:42:11] [Server thread/INFO]: Killer_Nachos lost connection: Disconnected
-[13:42:11] [Server thread/INFO]: Killer_Nachos left the game
-[13:42:20] [Server thread/INFO]: hi_ lost connection: Disconnected
-[13:42:20] [Server thread/INFO]: hi_ left the game
-[13:42:45] [Server thread/INFO]: Diddy_67 lost connection: Disconnected
-[13:42:45] [Server thread/INFO]: Diddy_67 left the game
-[13:44:13] [User Authenticator #6/INFO]: UUID of player hi_ is 0de7a445-9f6f-32e5-b661-94c7daf64b40
-[13:44:13] [Server thread/INFO]: hi_[/0:0:0:0:0:0:0:1%0:57002] logged in with entity id 4381 at ([world]-438.30000001192093, 16.0, 254.24458591626384)
-[13:44:30] [User Authenticator #6/INFO]: UUID of player Killer_Nachos is a82b059f-5902-303b-9661-3093e5a9e4a8
-[13:44:30] [Server thread/INFO]: Killer_Nachos[/0:0:0:0:0:0:0:1%0:55018] logged in with entity id 4530 at ([world]-426.24807767567296, 71.0, 355.64193098838655)
-[13:45:25] [User Authenticator #6/INFO]: UUID of player Diddy_67 is 1f7aaf98-06ed-316f-8541-481324c41c81
-[13:45:25] [Server thread/INFO]: Diddy_67[/0:0:0:0:0:0:0:1%0:58660] logged in with entity id 4670 at ([world]-438.8428409727919, 72.0, 329.91732359819395)
-[13:46:50] [Server thread/INFO]: hi_ was slain by Cave Spider
-[13:46:58] [Server thread/INFO]: hi_ lost connection: Disconnected
-[13:46:58] [Server thread/INFO]: hi_ left the game
-[13:47:01] [Server thread/INFO]: Killer_Nachos lost connection: Disconnected
-[13:47:01] [Server thread/INFO]: Killer_Nachos left the game
-[13:51:15] [Server thread/INFO]: Diddy_67 has made the advancement [Stone Age]
-[13:52:18] [User Authenticator #7/INFO]: UUID of player Killer_Nachos is a82b059f-5902-303b-9661-3093e5a9e4a8
-[13:52:18] [Server thread/INFO]: Killer_Nachos[/0:0:0:0:0:0:0:1%0:58570] logged in with entity id 5067 at ([world]-440.30000001192093, 54.0, 318.24754656500374)
-[13:53:02] [Async Chat Thread - #5/INFO]: <Diddy_67> wassap
-[13:53:22] [Async Chat Thread - #5/INFO]: <Killer_Nachos> might have to leave
-[13:53:27] [Async Chat Thread - #5/INFO]: <Diddy_67> why?
-[13:53:38] [Async Chat Thread - #5/INFO]: <Killer_Nachos> playing game miss anicino
-[13:53:47] [Async Chat Thread - #5/INFO]: <Killer_Nachos> t
-[13:53:48] [Server thread/INFO]: Diddy_67 lost connection: Disconnected
-[13:53:48] [Server thread/INFO]: Diddy_67 left the game
-[13:53:52] [Async Chat Thread - #5/INFO]: <Killer_Nachos> t
-[13:54:35] [Async Chat Thread - #5/INFO]: <Killer_Nachos> y
-[13:55:11] [Server thread/INFO]: Killer_Nachos has made the advancement [Stone Age]
-[14:04:59] [User Authenticator #8/INFO]: UUID of player Diddy_67 is 1f7aaf98-06ed-316f-8541-481324c41c81
-[14:04:59] [Server thread/INFO]: Diddy_67[/0:0:0:0:0:0:0:1%0:39456] logged in with entity id 5776 at ([world]-446.30000001192093, 64.0, 318.91623418738425)
-[14:05:39] [Async Chat Thread - #6/INFO]: <Killer_Nachos> e
-[14:05:54] [Server thread/INFO]: Killer_Nachos hit the ground too hard
-[14:06:02] [Async Chat Thread - #6/INFO]: <Diddy_67> buh
-[14:07:36] [Async Chat Thread - #7/INFO]: <Diddy_67> thank you
-[14:07:37] [Async Chat Thread - #7/INFO]: <Killer_Nachos> white bed yours
-[14:07:48] [Server thread/INFO]: Diddy_67 lost connection: Disconnected
-[14:07:48] [Server thread/INFO]: Diddy_67 left the game
-[14:08:01] [Async Chat Thread - #7/INFO]: <Killer_Nachos> the chest by our beds are ours
-[14:09:14] [Async Chat Thread - #8/INFO]: <Killer_Nachos> t
-[14:12:15] [User Authenticator #9/INFO]: UUID of player Diddy_67 is 1f7aaf98-06ed-316f-8541-481324c41c81
-[14:12:15] [Server thread/INFO]: Diddy_67[/0:0:0:0:0:0:0:1%0:51268] logged in with entity id 6056 at ([world]-442.85725255707143, 72.5625, 335.1312597006578)
-[14:13:00] [Server thread/INFO]: Diddy_67 has made the advancement [Getting an Upgrade]
-[14:13:37] [Async Chat Thread - #9/INFO]: <Killer_Nachos> chest by your bed is yours it has food
-[14:13:46] [Async Chat Thread - #9/INFO]: <Diddy_67> ok
-[14:15:14] [Async Chat Thread - #10/INFO]: <Diddy_67> bro
-[14:15:23] [Async Chat Thread - #10/INFO]: <Killer_Nachos> i got you iron
-[14:15:26] [Async Chat Thread - #10/INFO]: <Diddy_67> guess what
-[14:15:31] [Async Chat Thread - #10/INFO]: <Killer_Nachos> what
-[14:15:37] [Async Chat Thread - #10/INFO]: <Diddy_67> ur gay
-[14:15:41] [Async Chat Thread - #10/INFO]: <Killer_Nachos> hay
-[14:16:35] [Async Chat Thread - #10/INFO]: <Killer_Nachos> check your chest
-[14:16:51] [Server thread/INFO]: Diddy_67 has made the advancement [Acquire Hardware]
-[14:17:03] [Server thread/INFO]: Diddy_67 has made the advancement [Isn't It Iron Pick]
-[14:18:16] [Server thread/INFO]: Diddy_67 has made the advancement [Diamonds!]
-[14:19:00] [Async Chat Thread - #11/INFO]: <Killer_Nachos> can i have some pleses
-[14:19:08] [Async Chat Thread - #11/INFO]: <Diddy_67> sure
-[14:19:13] [Async Chat Thread - #11/INFO]: <Diddy_67> i got 9
-[14:19:20] [Async Chat Thread - #11/INFO]: <Diddy_67> 2 picks
-[14:19:27] [Async Chat Thread - #11/INFO]: <Killer_Nachos> can i have one pick
-[14:19:31] [Async Chat Thread - #11/INFO]: <Diddy_67> 1 enct table
-[14:19:35] [Async Chat Thread - #11/INFO]: <Diddy_67> ye
-[14:20:14] [Server thread/INFO]: Killer_Nachos has made the advancement [Diamonds!]
-[14:20:59] [User Authenticator #10/INFO]: UUID of player hi_ is 0de7a445-9f6f-32e5-b661-94c7daf64b40
-[14:20:59] [Server thread/INFO]: hi_[/0:0:0:0:0:0:0:1%0:50336] logged in with entity id 6727 at ([world]-382.21713127946725, 16.0, 221.699999988079)
-[14:21:19] [Server thread/INFO]: Diddy_67 has made the advancement [Suit Up]
-[14:21:57] [Async Chat Thread - #12/INFO]: <Diddy_67> imma go get some obsidion
-[14:22:00] [Server thread/INFO]: Killer_Nachos has made the advancement [Isn't It Iron Pick]
-[14:22:05] [Async Chat Thread - #12/INFO]: <hi_> where is everybody
-[14:22:10] [Async Chat Thread - #12/INFO]: <Killer_Nachos> in house
-[14:22:12] [Async Chat Thread - #12/INFO]: <Diddy_67> base
-[14:22:25] [Async Chat Thread - #12/INFO]: <Killer_Nachos> build neather portal
-[14:22:25] [Async Chat Thread - #12/INFO]: <hi_> what are the coordinates
-[14:22:43] [Async Chat Thread - #12/INFO]: <Diddy_67> -439, 72, 339
-[14:22:47] [Async Chat Thread - #12/INFO]: <Killer_Nachos> t
-[14:23:46] [Async Chat Thread - #12/INFO]: <Killer_Nachos> where are you nico
-[14:23:55] [Async Chat Thread - #12/INFO]: <hi_> I'm stuck
-[14:24:04] [Async Chat Thread - #12/INFO]: <Killer_Nachos> where
-[14:24:05] [Async Chat Thread - #12/INFO]: <hi_> I can't see anything its too dark
-[14:24:18] [Async Chat Thread - #12/INFO]: <hi_> I fell in a deep cave
-[14:24:35] [Server thread/INFO]: hi_ lost connection: Disconnected
-[14:24:35] [Server thread/INFO]: hi_ left the game
-[14:24:37] [User Authenticator #11/INFO]: UUID of player hi_ is 0de7a445-9f6f-32e5-b661-94c7daf64b40
-[14:24:37] [Server thread/INFO]: hi_[/0:0:0:0:0:0:0:1%0:33996] logged in with entity id 7160 at ([world]-303.69999998807907, 51.0, 253.83930525755767)
-[14:25:05] [Async Chat Thread - #12/INFO]: <Killer_Nachos> remeber the cords
-[14:25:18] [Async Chat Thread - #12/INFO]: <hi_> But I'm stuck
-[14:25:30] [Async Chat Thread - #12/INFO]: <Killer_Nachos> send me your cords
-[14:25:41] [Async Chat Thread - #12/INFO]: <hi_> -302, 48, 247
-[14:25:42] [Async Chat Thread - #12/INFO]: <Killer_Nachos> evan come help
-[14:25:54] [Async Chat Thread - #12/INFO]: <Diddy_67> im getting obsidion
-[14:26:06] [Server thread/INFO]: Diddy_67 has made the advancement [Ice Bucket Challenge]
-[14:26:22] [Async Chat Thread - #12/INFO]: <Killer_Nachos> zombies
-[14:26:45] [Async Chat Thread - #12/INFO]: <hi_> I can leave the game so you can sleep
-[14:26:51] [Async Chat Thread - #12/INFO]: <Killer_Nachos> k
-[14:26:55] [Server thread/INFO]: hi_ lost connection: Disconnected
-[14:26:55] [Server thread/INFO]: hi_ left the game
-[14:27:00] [Async Chat Thread - #12/INFO]: <Killer_Nachos> evan come sleep
-[14:27:46] [Async Chat Thread - #12/INFO]: <Killer_Nachos> evan sleep
-[14:27:58] [Async Chat Thread - #12/INFO]: <Diddy_67> im trying
-[14:28:05] [User Authenticator #12/INFO]: UUID of player hi_ is 0de7a445-9f6f-32e5-b661-94c7daf64b40
-[14:28:05] [Server thread/INFO]: hi_[/0:0:0:0:0:0:0:1%0:36558] logged in with entity id 7309 at ([world]-298.19576489717866, 47.0, 241.90176965478466)
-[14:28:09] [Server thread/INFO]: hi_ lost connection: Disconnected
-[14:28:09] [Server thread/INFO]: hi_ left the game
-[14:28:10] [Server thread/INFO]: Diddy_67 has made the advancement [Sweet dreams]
-[14:28:44] [User Authenticator #12/INFO]: UUID of player hi_ is 0de7a445-9f6f-32e5-b661-94c7daf64b40
-[14:28:44] [Server thread/INFO]: hi_[/0:0:0:0:0:0:0:1%0:38674] logged in with entity id 7376 at ([world]-298.19576489717866, 47.0, 241.90176965478466)
-[14:29:14] [Async Chat Thread - #13/INFO]: <Killer_Nachos> evan lets help nico
-[14:29:18] [Async Chat Thread - #13/INFO]: <Diddy_67> ok
-[14:29:22] [Async Chat Thread - #13/INFO]: <Diddy_67> how
-[14:29:27] [Async Chat Thread - #13/INFO]: <Killer_Nachos> nico send cords
-[14:29:37] [Async Chat Thread - #13/INFO]: <hi_> -299, 47, 241
-[14:29:55] [Async Chat Thread - #13/INFO]: <Killer_Nachos> lets go evan
-[14:30:00] [Async Chat Thread - #13/INFO]: <hi_> I guess this is how it feels to be blind
-[14:30:34] [Async Chat Thread - #13/INFO]: <Killer_Nachos> t
-[14:31:29] [Async Chat Thread - #13/INFO]: <Killer_Nachos> you in acave
-[14:31:35] [Async Chat Thread - #13/INFO]: <hi_> yeah
-[14:31:58] [Async Chat Thread - #13/INFO]: <Diddy_67> carter
-[14:32:02] [Async Chat Thread - #13/INFO]: <Killer_Nachos> yes
-[14:32:12] [Async Chat Thread - #13/INFO]: <Diddy_67> i think i found it
-[14:32:19] [Async Chat Thread - #13/INFO]: <Killer_Nachos> found what
-[14:32:25] [Async Chat Thread - #13/INFO]: <Diddy_67> the hole
-[14:32:35] [Async Chat Thread - #13/INFO]: <Killer_Nachos> where
-[14:32:39] [Async Chat Thread - #13/INFO]: <hi_> I can see you're name tag
-[14:32:44] [Async Chat Thread - #13/INFO]: <Diddy_67> do you have torchs
-[14:32:50] [Async Chat Thread - #13/INFO]: <Killer_Nachos> no
-[14:33:05] [Async Chat Thread - #13/INFO]: <hi_> Even I see you
-[14:33:08] [Async Chat Thread - #13/INFO]: <Diddy_67> nico
-[14:33:19] [Async Chat Thread - #13/INFO]: <Diddy_67> what do you have on you
-[14:33:43] [Async Chat Thread - #13/INFO]: <Killer_Nachos> we have to clean locker
-[14:34:00] [Async Chat Thread - #13/INFO]: <Diddy_67> what do you have on you nico
-[14:34:08] [Server thread/INFO]: Killer_Nachos lost connection: Disconnected
-[14:34:08] [Server thread/INFO]: Killer_Nachos left the game
-[14:34:10] [Async Chat Thread - #13/INFO]: <hi_> nothing
-[14:34:14] [Server thread/INFO]: hi_ lost connection: Disconnected
-[14:34:14] [Server thread/INFO]: hi_ left the game
-[14:37:23] [Server thread/INFO]: Diddy_67 has made the advancement [Monster Hunter]
-[14:39:03] [Async Chat Thread - #14/INFO]: <Diddy_67> tt
-[14:39:38] [User Authenticator #13/INFO]: UUID of player Killer_Nachos is a82b059f-5902-303b-9661-3093e5a9e4a8
-[14:39:38] [Server thread/INFO]: Killer_Nachos[/0:0:0:0:0:0:0:1%0:52986] logged in with entity id 8126 at ([world]-313.5697773692466, 70.0, 350.0539889049138)
-[14:39:44] [Async Chat Thread - #14/INFO]: <Diddy_67> x: -440 y: 72 z: 341 base
-[14:40:05] [Server thread/INFO]: Diddy_67 lost connection: Disconnected
-[14:40:05] [Server thread/INFO]: Diddy_67 left the game
-[14:41:08] [User Authenticator #14/INFO]: UUID of player hi_ is 0de7a445-9f6f-32e5-b661-94c7daf64b40
-[14:41:08] [Server thread/INFO]: hi_[/0:0:0:0:0:0:0:1%0:52862] logged in with entity id 8230 at ([world]-294.844566089336, 47.0, 240.4048612594951)
-[14:41:21] [Async Chat Thread - #15/INFO]: <Killer_Nachos> in base
-[14:41:24] [Async Chat Thread - #15/INFO]: <hi_> is anyone else her
-[14:41:30] [Async Chat Thread - #15/INFO]: <hi_> oh okay
-[14:41:36] [Async Chat Thread - #15/INFO]: <Killer_Nachos> me evean
-[14:41:55] [Async Chat Thread - #15/INFO]: <hi_> I'm still stuck
-[14:42:03] [Async Chat Thread - #15/INFO]: <hi_> too bad you can
-[14:42:12] [Async Chat Thread - #15/INFO]: <hi_> too bad you can't unstuck
-[14:42:58] [Async Chat Thread - #15/INFO]: <Killer_Nachos> get obsidan for neather portal evan
-[14:43:11] [Async Chat Thread - #15/INFO]: <Killer_Nachos> nico try dieing
-[14:43:31] [User Authenticator #15/INFO]: UUID of player Diddy_67 is 1f7aaf98-06ed-316f-8541-481324c41c81
-[14:43:31] [Server thread/INFO]: Diddy_67[/0:0:0:0:0:0:0:1%0:37818] logged in with entity id 8383 at ([world]-439.49385537810787, 72.0, 341.60490285109825)
-[14:43:48] [Async Chat Thread - #15/INFO]: <Killer_Nachos> get obsidan neather portal
-[14:43:58] [Async Chat Thread - #15/INFO]: <hi_> I'm jest gonna starve to death okay
-[14:44:03] [Async Chat Thread - #15/INFO]: <hi_> just
-[14:44:12] [Async Chat Thread - #15/INFO]: <Killer_Nachos> k
-[14:44:40] [Server thread/INFO]: Killer_Nachos lost connection: Disconnected
-[14:44:40] [Server thread/INFO]: Killer_Nachos left the game
-[14:51:13] [Server thread/INFO]: Diddy_67 lost connection: Disconnected
-[14:51:14] [Server thread/INFO]: Diddy_67 left the game
-[14:52:08] [User Authenticator #16/INFO]: UUID of player Killer_Nachos is a82b059f-5902-303b-9661-3093e5a9e4a8
-[14:52:08] [Server thread/INFO]: Killer_Nachos[/0:0:0:0:0:0:0:1%0:58082] logged in with entity id 8700 at ([world]-439.17282874883267, 72.0, 337.4160090008446)
-[14:52:24] [Async Chat Thread - #16/INFO]: <Killer_Nachos> in mr white can not play
-[14:52:45] [Async Chat Thread - #16/INFO]: <Killer_Nachos> et
-[14:53:31] [Server thread/INFO]: Killer_Nachos lost connection: Disconnected
-[14:53:31] [Server thread/INFO]: Killer_Nachos left the game
-[14:56:36] [Server thread/INFO]: hi_ lost connection: Disconnected
-[14:56:36] [Server thread/INFO]: hi_ left the game
-[14:56:51] [User Authenticator #17/INFO]: UUID of player hi_ is 0de7a445-9f6f-32e5-b661-94c7daf64b40
-[14:56:51] [Server thread/INFO]: hi_[/0:0:0:0:0:0:0:1%0:53288] logged in with entity id 8829 at ([world]-299.30000001192093, 14.0, 244.5974839900115)
-[14:57:12] [Async Chat Thread - #17/INFO]: <hi_> I can see again
-[14:57:23] [Async Chat Thread - #17/INFO]: <hi_> I'll have to mine my way out with my fists
-[14:58:28] [User Authenticator #18/INFO]: UUID of player Killer_Nachos is a82b059f-5902-303b-9661-3093e5a9e4a8
-[14:58:28] [Server thread/INFO]: Killer_Nachos[/0:0:0:0:0:0:0:1%0:42442] logged in with entity id 8907 at ([world]-442.28492674027206, 72.0, 334.7924667244432)
-[14:58:30] [Server thread/INFO]: hi_ lost connection: Disconnected
-[14:58:30] [Server thread/INFO]: hi_ left the game
-[14:58:38] [Async Chat Thread - #18/INFO]: <Killer_Nachos> shoot
-[14:58:56] [Server thread/INFO]: Killer_Nachos lost connection: Disconnected
-[14:58:56] [Server thread/INFO]: Killer_Nachos left the game
-[15:02:48] [User Authenticator #19/INFO]: UUID of player Killer_Nachos is a82b059f-5902-303b-9661-3093e5a9e4a8
-[15:02:48] [Server thread/INFO]: Killer_Nachos[/0:0:0:0:0:0:0:1%0:52746] logged in with entity id 9017 at ([world]-439.1299518512521, 72.0, 329.67998826966715)
-[15:02:54] [Async Chat Thread - #19/INFO]: <Killer_Nachos> t
-[15:03:11] [Async Chat Thread - #19/INFO]: <Killer_Nachos> who on server
-[15:04:03] [Server thread/INFO]: Killer_Nachos issued server command: /
-[15:04:27] [Server thread/INFO]: Killer_Nachos has made the advancement [Ice Bucket Challenge]
-[15:12:20] [Server thread/INFO]: Killer_Nachos has made the advancement [Hot Stuff]
-[15:23:37] [Server thread/INFO]: Killer_Nachos has made the advancement [Monster Hunter]
-[15:28:02] [User Authenticator #20/INFO]: UUID of player Diddy_67 is 1f7aaf98-06ed-316f-8541-481324c41c81
-[15:28:02] [Server thread/INFO]: Diddy_67[/0:0:0:0:0:0:0:1%0:37640] logged in with entity id 10465 at ([world]-442.5, 72.0, 334.5)
-[15:28:13] [Async Chat Thread - #20/INFO]: <Killer_Nachos> in mine
-[15:28:16] [Async Chat Thread - #20/INFO]: <Diddy_67> wassap
-[15:28:36] [Async Chat Thread - #20/INFO]: <Killer_Nachos> milhouse
-[15:29:04] [User Authenticator #21/INFO]: UUID of player hi_ is 0de7a445-9f6f-32e5-b661-94c7daf64b40
-[15:29:04] [Server thread/INFO]: hi_[/0:0:0:0:0:0:0:1%0:37056] logged in with entity id 10588 at ([world]-299.64445477819004, 17.0, 241.86239177686332)
-[15:29:13] [Async Chat Thread - #20/INFO]: <Killer_Nachos> what is up
-[15:29:20] [Async Chat Thread - #20/INFO]: <hi_> hi
-[15:30:02] [Server thread/INFO]: hi_ fell from a high place
-[15:30:03] [Async Chat Thread - #20/INFO]: <Killer_Nachos> nico i gave you dimond and builr portal rome
-[15:30:13] [Server thread/INFO]: hi_ lost connection: Disconnected
-[15:30:13] [Server thread/INFO]: hi_ left the game
-[15:30:48] [User Authenticator #22/INFO]: UUID of player hi_ is 0de7a445-9f6f-32e5-b661-94c7daf64b40
-[15:30:48] [Server thread/INFO]: hi_[/0:0:0:0:0:0:0:1%0:36754] logged in with entity id 10867 at ([world]-299.30000001192093, 8.0, 240.4996793158251)
-[15:31:15] [Server thread/INFO]: Diddy_67 lost connection: Timed out
-[15:31:15] [Server thread/INFO]: Diddy_67 left the game
-[15:32:04] [Async Chat Thread - #21/INFO]: <Killer_Nachos> nico?
-[15:32:18] [Async Chat Thread - #21/INFO]: <hi_> what are your coordinates
-[15:32:35] [Async Chat Thread - #21/INFO]: <Killer_Nachos> one sec
-[15:32:37] [User Authenticator #23/INFO]: UUID of player Diddy_67 is 1f7aaf98-06ed-316f-8541-481324c41c81
-[15:32:37] [Server thread/INFO]: Diddy_67[/0:0:0:0:0:0:0:1%0:40196] logged in with entity id 11148 at ([world]-413.41381552885565, 70.0, 360.9721522770075)
-[15:32:49] [Async Chat Thread - #21/INFO]: <Killer_Nachos> evan send ico cords
-[15:32:59] [Async Chat Thread - #21/INFO]: <hi_> I'm at the base
-[15:33:02] [Async Chat Thread - #21/INFO]: <Diddy_67> wym ico
-[15:33:23] [Server thread/INFO]: hi_ has made the advancement [Diamonds!]
-[15:33:45] [Async Chat Thread - #21/INFO]: <Killer_Nachos> you like portal room
-[15:33:58] [Async Chat Thread - #21/INFO]: <hi_> yeah
-[15:34:32] [Async Chat Thread - #21/INFO]: <hi_> I need tools
-[15:34:58] [Async Chat Thread - #21/INFO]: <hi_> can I use the pickaxe
-[15:34:59] [Async Chat Thread - #21/INFO]: <Killer_Nachos> gave you coble
-[15:35:40] [Server thread/INFO]: Diddy_67 lost connection: Disconnected
-[15:35:40] [Server thread/INFO]: Diddy_67 left the game
-[15:36:56] [Server thread/INFO]: hi_ lost connection: Disconnected
-[15:36:56] [Server thread/INFO]: hi_ left the game
-[15:38:44] [User Authenticator #24/INFO]: UUID of player hi_ is 0de7a445-9f6f-32e5-b661-94c7daf64b40
-[15:38:44] [Server thread/INFO]: hi_[/0:0:0:0:0:0:0:1%0:35084] logged in with entity id 11682 at ([world]-437.2712470030227, 11.0, 252.71345185639493)
-[15:39:05] [Server thread/INFO]: hi_ has made the advancement [Ice Bucket Challenge]
-[15:40:25] [User Authenticator #25/INFO]: UUID of player Diddy_67 is 1f7aaf98-06ed-316f-8541-481324c41c81
-[15:40:25] [Server thread/INFO]: Diddy_67[/0:0:0:0:0:0:0:1%0:56760] logged in with entity id 11808 at ([world]-279.4950408586773, 74.0, 302.81524671177937)
-[15:40:31] [User Authenticator #25/INFO]: UUID of player owen_is_goateed is 6024d038-3d12-3888-935c-abd2af62b3b7
-[15:40:31] [Server thread/INFO]: owen_is_goateed[/0:0:0:0:0:0:0:1%0:49170] logged in with entity id 11953 at ([world]-201.5, 67.0, 252.5)
-[15:40:45] [Server thread/INFO]: hi_ tried to swim in lava
-[15:40:49] [Async Chat Thread - #22/INFO]: <Diddy_67> ill come back to base
-[15:41:00] [Server thread/INFO]: hi_ lost connection: Disconnected
-[15:41:00] [Server thread/INFO]: hi_ left the game
-[15:41:52] [User Authenticator #26/INFO]: UUID of player hi_ is 0de7a445-9f6f-32e5-b661-94c7daf64b40
-[15:41:52] [Server thread/INFO]: hi_[/0:0:0:0:0:0:0:1%0:41302] logged in with entity id 12388 at ([world]-435.823386183084, 10.39540623793006, 248.67103736870527)
-[15:42:05] [Async Chat Thread - #23/INFO]: <hi_> The lava killed me
-[15:42:13] [Async Chat Thread - #23/INFO]: <hi_> The pickaxe burned
-[15:42:26] [Async Chat Thread - #23/INFO]: <hi_> The lag killed me
-[15:42:31] [User Authenticator #26/INFO]: UUID of player Oliver is 64a1980a-dbfd-33d6-bad5-39e3dfebbecc
-[15:42:31] [Server thread/INFO]: Oliver[/0:0:0:0:0:0:0:1%0:33098] logged in with entity id 12541 at ([world]-216.5, 68.0, 250.5)
-[15:42:50] [Async Chat Thread - #23/INFO]: <hi_> Everbody to the base
-[15:42:54] [Async Chat Thread - #23/INFO]: <Oliver> hi
-[15:42:58] [Async Chat Thread - #23/INFO]: <Killer_Nachos> k
-[15:43:17] [Async Chat Thread - #23/INFO]: <Oliver> nico?
-[15:43:25] [Async Chat Thread - #23/INFO]: <Oliver> help
-[15:43:25] [Async Chat Thread - #23/INFO]: <Killer_Nachos> im carter
-[15:43:36] [Async Chat Thread - #23/INFO]: <hi_> Where are you, Oliver
-[15:43:40] [Async Chat Thread - #23/INFO]: <Oliver> help me
-[15:43:48] [Async Chat Thread - #23/INFO]: <Oliver> idk
-[15:44:02] [Async Chat Thread - #23/INFO]: <hi_> I'm going to quickly raid a temple
-[15:44:09] [Async Chat Thread - #23/INFO]: <Oliver> -295,71,206
-[15:44:27] [Async Chat Thread - #23/INFO]: <Oliver> help
-[15:44:44] [Async Chat Thread - #23/INFO]: <Oliver> please
-[15:44:52] [Async Chat Thread - #23/INFO]: <Oliver> help
-[15:45:03] [Server thread/INFO]: owen_is_goateed has made the advancement [Sweet dreams]
-[15:45:16] [Async Chat Thread - #23/INFO]: <Oliver> owen help
-[15:45:20] [Server thread/INFO]: owen_is_goateed has made the advancement [Getting an Upgrade]
-[15:45:32] [Async Chat Thread - #23/INFO]: <hi_> It's getting laggy
-[15:45:32] [Async Chat Thread - #23/INFO]: <Oliver> look at the cordinates
-[15:46:02] [Async Chat Thread - #23/INFO]: <Oliver> what are the cordinates for the base
-[15:46:06] [Server thread/INFO]: owen_is_goateed has made the advancement [Stone Age]
-[15:46:18] [Async Chat Thread - #23/INFO]: <Diddy_67> -440 72 338
-[15:46:32] [Async Chat Thread - #23/INFO]: <Killer_Nachos> get your own bed
-[15:47:08] [Async Chat Thread - #23/INFO]: <owen_is_goateed> -439, 72, 332
-[15:47:42] [Server thread/INFO]: owen_is_goateed has made the advancement [Ice Bucket Challenge]
-[15:48:17] [Async Chat Thread - #24/INFO]: <owen_is_goateed> hi
-[15:48:38] [Server thread/INFO]: owen_is_goateed has made the advancement [Acquire Hardware]
-[15:48:59] [Async Chat Thread - #24/INFO]: <Diddy_67> who took the obsidion from my chest
-[15:49:07] [Server thread/INFO]: owen_is_goateed has made the advancement [Suit Up]
-[15:49:30] [Async Chat Thread - #24/INFO]: <Diddy_67> who took my obsidian
-[15:49:37] [Async Chat Thread - #24/INFO]: <Killer_Nachos> owen this your fernec
-[15:50:10] [Async Chat Thread - #24/INFO]: <Diddy_67> bro
-[15:50:16] [Async Chat Thread - #24/INFO]: <owen_is_goateed> bye
-[15:50:27] [Async Chat Thread - #24/INFO]: <Diddy_67> who took the obsidian
-[15:51:08] [Server thread/INFO]: hi_ lost connection: Disconnected
-[15:51:08] [Server thread/INFO]: hi_ left the game
-[15:51:40] [Async Chat Thread - #25/INFO]: <Killer_Nachos> mine
-[15:51:46] [Async Chat Thread - #25/INFO]: <Diddy_67> who took my obsidian
-[15:51:48] [User Authenticator #27/INFO]: UUID of player hi_ is 0de7a445-9f6f-32e5-b661-94c7daf64b40
-[15:51:48] [Server thread/INFO]: hi_[/0:0:0:0:0:0:0:1%0:47890] logged in with entity id 13771 at ([world]-357.3809337879599, 53.0, 89.6358252819614)
-[15:51:56] [Async Chat Thread - #25/INFO]: <Killer_Nachos> do not know
-[15:52:00] [Server thread/INFO]: Oliver issued server command: /some one help me
-[15:52:11] [Async Chat Thread - #25/INFO]: <Oliver> someone help me
-[15:52:34] [Async Chat Thread - #25/INFO]: <Killer_Nachos> owen took it
-[15:52:52] [Async Chat Thread - #25/INFO]: <Oliver> nico
-[15:52:59] [Async Chat Thread - #25/INFO]: <Oliver> carter
-[15:53:01] [Async Chat Thread - #25/INFO]: <hi_> What
-[15:53:03] [Async Chat Thread - #25/INFO]: <Killer_Nachos> evan give me armour
-[15:53:04] [Async Chat Thread - #25/INFO]: <Oliver> anyone
-[15:53:17] [Async Chat Thread - #25/INFO]: <Diddy_67> obsidian
-[15:53:31] [Async Chat Thread - #25/INFO]: <Oliver> what is your name
-[15:53:38] [Server thread/INFO]: owen_is_goateed was slain by Diddy_67
-[15:53:55] [Async Chat Thread - #25/INFO]: <hi_> What do you want oliver
-[15:53:56] [Async Chat Thread - #25/INFO]: <Oliver> diddy?
-[15:54:05] [Async Chat Thread - #25/INFO]: <Oliver> how are you
-[15:54:09] [Async Chat Thread - #25/INFO]: <Oliver> and help
-[15:54:27] [Async Chat Thread - #25/INFO]: <Killer_Nachos> oliver
-[15:54:32] [Async Chat Thread - #25/INFO]: <Killer_Nachos> over here
-[15:57:23] [Async Chat Thread - #26/INFO]: <Oliver> cater
-[15:57:29] [Async Chat Thread - #26/INFO]: <Killer_Nachos> yes
-[15:57:35] [Async Chat Thread - #26/INFO]: <Oliver> help me
-[15:57:53] [Async Chat Thread - #26/INFO]: <Oliver> where are you
-[15:57:56] [Async Chat Thread - #26/INFO]: <Killer_Nachos> come to big village house
-[15:58:25] [Async Chat Thread - #26/INFO]: <Oliver> toss me loot
-[15:58:34] [Server thread/INFO]: Oliver was slain by Killer_Nachos
-[15:58:49] [Async Chat Thread - #26/INFO]: <Killer_Nachos> do n ot take i will give
-[15:58:55] [Async Chat Thread - #26/INFO]: <Oliver> carter I will kill you
-[15:59:31] [Async Chat Thread - #26/INFO]: <Killer_Nachos> come back i will give you i ron
-[15:59:59] [Async Chat Thread - #26/INFO]: <Oliver> bring it to me
-[16:00:09] [Async Chat Thread - #26/INFO]: <Killer_Nachos> its in your chest'
-[16:00:11] [Async Chat Thread - #26/INFO]: <Diddy_67> GUYS
-[16:00:16] [Async Chat Thread - #26/INFO]: <Oliver> -269,72,259
-[16:00:24] [Async Chat Thread - #26/INFO]: <hi_> What evan
-[16:00:38] [Async Chat Thread - #26/INFO]: <Oliver> who is hi_
-[16:00:57] [Async Chat Thread - #26/INFO]: <hi_> Evan take a golden apple
-[16:02:40] [Async Chat Thread - #27/INFO]: <Diddy_67> can i have the enct table
-[16:02:50] [Async Chat Thread - #27/INFO]: <hi_> Yeah
-[16:03:39] [Async Chat Thread - #27/INFO]: <Diddy_67> we need a cow farm for leather
-[16:03:57] [Async Chat Thread - #27/INFO]: <hi_> I have saddles
-[16:04:03] [Async Chat Thread - #27/INFO]: <Killer_Nachos> i have fences out side of house
-[16:04:11] [Async Chat Thread - #27/INFO]: <Diddy_67> perfect
-[16:04:19] [Async Chat Thread - #27/INFO]: <hi_> And I can farm
-[16:05:54] [Async Chat Thread - #28/INFO]: <Killer_Nachos> eevan need sufgar cane
-[16:06:05] [Async Chat Thread - #28/INFO]: <Diddy_67> im making a farm
-[16:07:02] [Async Chat Thread - #28/INFO]: <Diddy_67> now we just need leather
-[16:07:25] [Async Chat Thread - #28/INFO]: <Killer_Nachos> i have wheat in chest
-[16:08:50] [Async Chat Thread - #29/INFO]: <Killer_Nachos> need coble ond bed
-[16:12:34] [Async Chat Thread - #30/INFO]: <Diddy_67> i found a ton of sheep
-[16:13:19] [Server thread/INFO]: Oliver was slain by Diddy_67
-[16:13:36] [User Authenticator #28/INFO]: UUID of player Skibidi_Cal is 2c546282-5d32-30b4-9a4a-93e78f4ab42f
-[16:13:36] [Server thread/INFO]: Skibidi_Cal[/0:0:0:0:0:0:0:1%0:45500] logged in with entity id 16012 at ([world]-207.5, 66.0, 257.5)
-[16:13:46] [Server thread/INFO]: Skibidi_Cal issued server command: /yo wheres base
-[16:13:53] [Async Chat Thread - #31/INFO]: <Skibidi_Cal> where is base
-[16:14:05] [Async Chat Thread - #31/INFO]: <Killer_Nachos> no one is telling you
-[16:14:07] [Async Chat Thread - #31/INFO]: <owen_is_goateed> -441, 72, 331
-[16:14:12] [Async Chat Thread - #31/INFO]: <Diddy_67> bro
-[16:14:17] [Async Chat Thread - #31/INFO]: <Skibidi_Cal> ill just make my own then
-[16:14:28] [Async Chat Thread - #31/INFO]: <hi_> Cal you have to join a different server or it will get really laggy
-[16:14:36] [Async Chat Thread - #31/INFO]: <owen_is_goateed> t
-[16:15:28] [Server thread/INFO]: owen_is_goateed has made the advancement [A Seedy Place]
-[16:15:36] [Server thread/INFO]: Skibidi_Cal issued server command: /
-[16:17:14] [Server thread/INFO]: Diddy_67 has made the advancement [The Parrots and the Bats]
-[16:17:17] [User Authenticator #29/INFO]: UUID of player Mason_Torres is 6b8d5b1a-9990-3619-8dd4-fd3b485b5a23
-[16:17:17] [Server thread/INFO]: Mason_Torres[/0:0:0:0:0:0:0:1%0:58590] logged in with entity id 16647 at ([world]-211.5, 67.0, 254.5)
-[16:18:25] [Server thread/INFO]: Skibidi_Cal has made the advancement [Stone Age]
-[16:18:27] [Async Chat Thread - #32/INFO]: <Diddy_67> can i have my wheat
-[16:18:32] [Server thread/INFO]: Killer_Nachos has made the advancement [The Parrots and the Bats]
-[16:18:33] [Server thread/INFO]: Oliver lost connection: Timed out
-[16:18:33] [Server thread/INFO]: Oliver left the game
-[16:18:44] [Async Chat Thread - #32/INFO]: <hi_> Somebody needs to get off the server its running really slow
-[16:19:02] [Server thread/INFO]: Mason_Torres has made the advancement [Acquire Hardware]
-[16:19:05] [Async Chat Thread - #32/INFO]: <owen_is_goateed> mason and cal joined late they should leave
-[16:19:11] [Async Chat Thread - #32/INFO]: <Diddy_67> can i have my wheat
-[16:19:28] [Async Chat Thread - #32/INFO]: <owen_is_goateed> i have wheat i can give some wheat to you
-[16:19:34] [Server thread/INFO]: Mason_Torres has made the advancement [Isn't It Iron Pick]
-[16:19:40] [Async Chat Thread - #32/INFO]: <Diddy_67> carter
-[16:19:45] [Async Chat Thread - #32/INFO]: <Diddy_67> all of it
-[16:20:10] [Server thread/INFO]: Mason_Torres has made the advancement [Diamonds!]
-[16:20:16] [Async Chat Thread - #32/INFO]: <Diddy_67> all of it
-[16:20:53] [Async Chat Thread - #32/INFO]: <owen_is_goateed> hi
-[16:20:57] [Async Chat Thread - #32/INFO]: <owen_is_goateed> sleep
-[16:20:58] [Async Chat Thread - #32/INFO]: <owen_is_goateed> sleep
-[16:21:00] [Async Chat Thread - #32/INFO]: <owen_is_goateed> sleep
-[16:21:35] [Async Chat Thread - #32/INFO]: <owen_is_goateed> don't steal the diamonds
-[16:21:41] [Async Chat Thread - #32/INFO]: <owen_is_goateed> mason
-[16:22:27] [Async Chat Thread - #32/INFO]: <Diddy_67> Who keeps stealing all my food
-[16:22:29] [Server thread/INFO]: Skibidi_Cal has made the advancement [Getting an Upgrade]
-[16:22:39] [Async Chat Thread - #32/INFO]: <owen_is_goateed> what do you mean?
-[16:22:44] [Async Chat Thread - #32/INFO]: <Killer_Nachos> it chase it took all our dimondas
-[16:22:52] [Server thread/INFO]: Skibidi_Cal has made the advancement [Sweet dreams]
-[16:22:54] [Async Chat Thread - #32/INFO]: <Killer_Nachos> his name is mason tores
-[16:23:03] [Async Chat Thread - #32/INFO]: <owen_is_goateed> sleeep or u can kill chase
-[16:23:13] [Server thread/INFO]: hi_ has made the advancement [Monster Hunter]
-[16:23:31] [Async Chat Thread - #32/INFO]: <Diddy_67> well can i at least have my wheat back
-[16:23:41] [Async Chat Thread - #32/INFO]: <owen_is_goateed> btw who is is diddy 67?
-[16:23:41] [Async Chat Thread - #32/INFO]: <hi_> I have wheat
-[16:23:42] [Async Chat Thread - #32/INFO]: <Killer_Nachos> lets blow them up its cal and chase
-[16:23:50] [Async Chat Thread - #32/INFO]: <owen_is_goateed> I have wheat to
-[16:23:53] [Async Chat Thread - #32/INFO]: <Skibidi_Cal> i didnt steal
-[16:23:59] [Async Chat Thread - #32/INFO]: <Skibidi_Cal> check the achievements
-[16:24:03] [Async Chat Thread - #32/INFO]: <owen_is_goateed> yes you did
-[16:24:16] [Async Chat Thread - #32/INFO]: <owen_is_goateed> yes I saw it to in achivments
-[16:24:25] [Server thread/INFO]: Mason_Torres was slain by Zombie
-[16:24:28] [Async Chat Thread - #32/INFO]: <owen_is_goateed> gett himmm!!!!!!!!!!!!
-[16:25:04] [Async Chat Thread - #32/INFO]: <owen_is_goateed> guys sleep
-[16:25:10] [Async Chat Thread - #32/INFO]: <Killer_Nachos> lets protect our base with our lifes
-[16:25:20] [Async Chat Thread - #32/INFO]: <owen_is_goateed> yes agreed
-[16:25:28] [Async Chat Thread - #32/INFO]: <Diddy_67> yes
-[16:25:34] [Async Chat Thread - #32/INFO]: <Skibidi_Cal> sleep
-[16:25:52] [Async Chat Thread - #32/INFO]: <owen_is_goateed> bro who is diddy 67 is it carter, nico, or evan?
-[16:25:57] [Server thread/INFO]: Skibidi_Cal has made the advancement [Monster Hunter]
-[16:26:05] [Async Chat Thread - #32/INFO]: <Diddy_67> evan
-[16:26:18] [Async Chat Thread - #32/INFO]: <owen_is_goateed> cool sorry about earlier
-[16:26:54] [Server thread/INFO]: Mason_Torres was slain by hi_
-[16:27:30] [Async Chat Thread - #33/INFO]: <Diddy_67> can i get some stone
-[16:27:44] [Async Chat Thread - #33/INFO]: <Diddy_67> thanks
-[16:27:53] [Async Chat Thread - #33/INFO]: <owen_is_goateed> he didn't drop anything i do have some wheat in my chest upstairs if anyone needs wheat
-[16:28:26] [Server thread/INFO]: Mason_Torres was slain by hi_
-[16:28:30] [Async Chat Thread - #33/INFO]: <owen_is_goateed> can i have some coal to make some torchs
-[16:29:45] [Async Chat Thread - #34/INFO]: <owen_is_goateed> can i plz have some coal just like one piece will do
-[16:29:58] [Server thread/INFO]: Killer_Nachos hit the ground too hard
-[16:30:19] [Async Chat Thread - #34/INFO]: <owen_is_goateed> don't steal his stuff!!!!!!
-[16:31:35] [Async Chat Thread - #35/INFO]: <Killer_Nachos> stay away chase
-[16:31:37] [Async Chat Thread - #35/INFO]: <owen_is_goateed> can i have cola?
-[16:31:41] [Async Chat Thread - #35/INFO]: <owen_is_goateed> coal
-[16:31:47] [Async Chat Thread - #35/INFO]: <Killer_Nachos> cal is wecome
-[16:31:53] [Async Chat Thread - #35/INFO]: <owen_is_goateed> k
-[16:31:54] [Async Chat Thread - #35/INFO]: <Killer_Nachos> welcome
-[16:32:09] [Async Chat Thread - #35/INFO]: <owen_is_goateed> nico where u fighting a witch
-[16:32:19] [Async Chat Thread - #35/INFO]: <hi_> No
-[16:32:30] [Async Chat Thread - #35/INFO]: <hi_> Unless you're talking about chase
-[16:32:40] [Server thread/INFO]: Skibidi_Cal has made the advancement [Isn't It Iron Pick]
-[16:32:40] [Server thread/INFO]: Skibidi_Cal has made the advancement [Acquire Hardware]
-[16:32:40] [Server thread/INFO]: Skibidi_Cal has made the advancement [Diamonds!]
-[16:32:52] [Async Chat Thread - #35/INFO]: <Skibidi_Cal> i found on ground
-[16:33:00] [Server thread/INFO]: Mason_Torres fell from a high place
-[16:33:00] [Server thread/INFO]: Killer_Nachos lost connection: Disconnected
-[16:33:00] [Server thread/INFO]: Killer_Nachos left the game
-[16:33:01] [Async Chat Thread - #35/INFO]: <owen_is_goateed> why is their a sheep in a tree
-[16:33:16] [Server thread/INFO]: owen_is_goateed lost connection: Disconnected
-[16:33:16] [Server thread/INFO]: owen_is_goateed left the game
-[16:33:28] [Server thread/INFO]: Skibidi_Cal lost connection: Disconnected
-[16:33:28] [Server thread/INFO]: Skibidi_Cal left the game
-[16:33:34] [Server thread/INFO]: Mason_Torres lost connection: Disconnected
-[16:33:34] [Server thread/INFO]: Mason_Torres left the game
-[16:33:34] [Server thread/INFO]: hi_ lost connection: Disconnected
-[16:33:34] [Server thread/INFO]: hi_ left the game
-[16:33:47] [Server thread/INFO]: Diddy_67 lost connection: Disconnected
-[16:33:47] [Server thread/INFO]: Diddy_67 left the game
-[17:03:44] [User Authenticator #30/INFO]: UUID of player hi_ is 0de7a445-9f6f-32e5-b661-94c7daf64b40
-[17:03:44] [Server thread/INFO]: hi_[/0:0:0:0:0:0:0:1%0:57636] logged in with entity id 19796 at ([world]-438.6567198302957, 72.0, 345.93982284372635)
-[17:04:00] [User Authenticator #30/INFO]: UUID of player owen_is_goateed is 6024d038-3d12-3888-935c-abd2af62b3b7
-[17:04:00] [Server thread/INFO]: owen_is_goateed[/0:0:0:0:0:0:0:1%0:59740] logged in with entity id 19890 at ([world]-454.30000001192093, 71.0, 335.4500698854372)
-[17:04:04] [User Authenticator #30/INFO]: UUID of player Killer_Nachos is a82b059f-5902-303b-9661-3093e5a9e4a8
-[17:04:04] [Server thread/INFO]: Killer_Nachos[/0:0:0:0:0:0:0:1%0:43684] logged in with entity id 19901 at ([world]-439.5718650443117, 72.0, 336.73364152880146)
-[17:04:10] [User Authenticator #30/INFO]: UUID of player Mason_Torres is 6b8d5b1a-9990-3619-8dd4-fd3b485b5a23
-[17:04:10] [Server thread/INFO]: Mason_Torres[/0:0:0:0:0:0:0:1%0:43696] logged in with entity id 19908 at ([world]-275.7584525777312, 74.0, 290.0547099775524)
-[17:05:30] [Async Chat Thread - #36/INFO]: <Killer_Nachos> sorry
-[17:05:35] [Server thread/INFO]: Mason_Torres issued server command: /its ok
-[17:05:44] [Async Chat Thread - #36/INFO]: <Mason_Torres> its ok
-[17:05:50] [Async Chat Thread - #36/INFO]: <Killer_Nachos> you go upstairs with owen
-[17:05:59] [Async Chat Thread - #36/INFO]: <Killer_Nachos> stop
-[17:06:49] [Server thread/INFO]: owen_is_goateed lost connection: Disconnected
-[17:06:49] [Server thread/INFO]: owen_is_goateed left the game
-[17:07:08] [Async Chat Thread - #37/INFO]: <Mason_Torres> can i have some iron
-[17:07:16] [Async Chat Thread - #37/INFO]: <Mason_Torres> just 1
-[17:07:29] [Async Chat Thread - #37/INFO]: <Killer_Nachos> can i get wood for your bed
-[17:07:46] [User Authenticator #31/INFO]: UUID of player owen_is_goateed is 6024d038-3d12-3888-935c-abd2af62b3b7
-[17:07:46] [Server thread/INFO]: owen_is_goateed[/0:0:0:0:0:0:0:1%0:42100] logged in with entity id 20114 at ([world]-440.328909118882, 76.0, 327.508746908009)
-[17:07:59] [Async Chat Thread - #37/INFO]: <Killer_Nachos> need 3
-[17:08:05] [Async Chat Thread - #37/INFO]: <Mason_Torres> sorry i only had one ill get more
-[17:08:20] [Async Chat Thread - #37/INFO]: <Killer_Nachos> k you can move in with owen
-[17:08:38] [User Authenticator #31/INFO]: UUID of player Skibidi_Cal is 2c546282-5d32-30b4-9a4a-93e78f4ab42f
-[17:08:38] [Server thread/INFO]: Skibidi_Cal[/0:0:0:0:0:0:0:1%0:59750] logged in with entity id 20244 at ([world]-576.0859614461365, 73.0, 378.9554278154417)
-[17:08:46] [Async Chat Thread - #37/INFO]: <Skibidi_Cal> hey fellas
-[17:08:47] [Async Chat Thread - #37/INFO]: <Mason_Torres> cal what are your coords
-[17:09:08] [Async Chat Thread - #37/INFO]: <Skibidi_Cal> -575, 73, 380
-[17:09:18] [Async Chat Thread - #37/INFO]: <Skibidi_Cal> by the mountain
-[17:09:30] [Async Chat Thread - #37/INFO]: <Skibidi_Cal> just tell me when you get here
-[17:09:49] [Async Chat Thread - #37/INFO]: <Killer_Nachos> chase bed is upstairs now
-[17:09:59] [Async Chat Thread - #37/INFO]: <Mason_Torres> im here
-[17:10:09] [Server thread/INFO]: hi_ lost connection: Disconnected
-[17:10:09] [Server thread/INFO]: hi_ left the game
-[17:10:27] [Server thread/INFO]: Mason_Torres has made the advancement [Stone Age]
-[17:10:43] [User Authenticator #32/INFO]: UUID of player hi_ is 0de7a445-9f6f-32e5-b661-94c7daf64b40
-[17:10:43] [Server thread/INFO]: hi_[/0:0:0:0:0:0:0:1%0:54774] logged in with entity id 20805 at ([world]-515.3277388597103, 70.0, 353.49035657473945)
-[17:10:53] [Async Chat Thread - #37/INFO]: <owen_is_goateed> I will make the sign for your bed chase
-[17:10:55] [Async Chat Thread - #37/INFO]: <Skibidi_Cal> you can go mining if you want
-[17:11:01] [Async Chat Thread - #37/INFO]: <Skibidi_Cal> ill build a base
-[17:11:17] [Async Chat Thread - #37/INFO]: <hi_> There is a desert temple that could become a base
-[17:11:25] [Async Chat Thread - #37/INFO]: <Killer_Nachos> no
-[17:12:13] [Async Chat Thread - #37/INFO]: <Mason_Torres> me and cal will make our own ase
-[17:12:17] [Async Chat Thread - #37/INFO]: <Mason_Torres> base
-[17:12:22] [Async Chat Thread - #37/INFO]: <Killer_Nachos> k
-[17:12:50] [Server thread/INFO]: Killer_Nachos lost connection: Disconnected
-[17:12:50] [Server thread/INFO]: Killer_Nachos left the game
-[17:12:55] [Async Chat Thread - #37/INFO]: <Mason_Torres> cal can i have 2 stone
-[17:13:17] [Async Chat Thread - #37/INFO]: <Mason_Torres> thank you
-[17:13:38] [User Authenticator #33/INFO]: UUID of player Killer_Nachos is a82b059f-5902-303b-9661-3093e5a9e4a8
-[17:13:38] [Server thread/INFO]: Killer_Nachos[/0:0:0:0:0:0:0:1%0:56202] logged in with entity id 21282 at ([world]-441.1430495046641, 76.0, 334.2709475584043)
-[17:13:51] [Async Chat Thread - #37/INFO]: <Skibidi_Cal> we can make our own rooms
-[17:13:55] [Async Chat Thread - #37/INFO]: <Mason_Torres> ok
-[17:14:55] [Async Chat Thread - #38/INFO]: <hi_> Carter and owen I'm going to make a base in the east
-[17:16:01] [User Authenticator #34/INFO]: UUID of player ChickenEggs is 57d2c2d5-ee1a-33b3-9917-f5338fa27592
-[17:16:01] [Server thread/INFO]: ChickenEggs[/0:0:0:0:0:0:0:1%0:49102] logged in with entity id 21895 at ([world]-206.5, 68.0, 266.5)
-[17:16:11] [Async Chat Thread - #39/INFO]: <Skibidi_Cal> who tf is chicken eggs
-[17:16:12] [Async Chat Thread - #39/INFO]: <Killer_Nachos> who are you
-[17:16:14] [Async Chat Thread - #39/INFO]: <owen_is_goateed> who is chicken eggs
-[17:16:25] [User Authenticator #34/INFO]: UUID of player friend_ is 0a20915c-40a9-3e55-81a0-30d6f5c3a785
-[17:16:25] [Server thread/INFO]: friend_[/0:0:0:0:0:0:0:1%0:52194] logged in with entity id 21966 at ([world]-210.5, 67.0, 257.5)
-[17:16:35] [Server thread/INFO]: Mason_Torres issued server command: /cal it is tex and jackson
-[17:16:40] [Async Chat Thread - #39/INFO]: <Skibidi_Cal> chase, are you sharing it
-[17:16:48] [Async Chat Thread - #39/INFO]: <Mason_Torres> it is tex and jackson
-[17:16:50] [Async Chat Thread - #39/INFO]: <owen_is_goateed> who is chicken eggs and friend type t to enter chat
-[17:17:30] [Async Chat Thread - #39/INFO]: <Skibidi_Cal> did u invite them
-[17:17:38] [Async Chat Thread - #39/INFO]: <Mason_Torres> si
-[17:17:44] [Async Chat Thread - #39/INFO]: <Skibidi_Cal> who are they
-[17:17:48] [Async Chat Thread - #39/INFO]: <Killer_Nachos> no more people
-[17:17:57] [Server thread/INFO]: Mason_Torres issued server command: /ok
-[17:17:58] [Async Chat Thread - #39/INFO]: <owen_is_goateed> no idea
-[17:18:02] [Async Chat Thread - #39/INFO]: <Mason_Torres> ok
-[17:18:12] [Async Chat Thread - #39/INFO]: <Mason_Torres> tex and jack will live with us cal
-[17:18:17] [Async Chat Thread - #39/INFO]: <Skibidi_Cal> ok
-[17:18:25] [Async Chat Thread - #39/INFO]: <Skibidi_Cal> no griefing
-[17:18:40] [Async Chat Thread - #39/INFO]: <Killer_Nachos> do not share any more or it will lag
-[17:19:22] [Async Chat Thread - #39/INFO]: <Killer_Nachos> we have guest bed if you guys need
-[17:20:11] [Server thread/INFO]: Mason_Torres has made the advancement [Getting an Upgrade]
-[17:21:41] [Server thread/INFO]: Mason_Torres issued server command: /we need torch
-[17:21:48] [Async Chat Thread - #40/INFO]: <Mason_Torres> we need torch
-[17:21:56] [Server thread/INFO]: ChickenEggs has made the advancement [Getting an Upgrade]
-[17:22:01] [Async Chat Thread - #40/INFO]: <Killer_Nachos> i have a spare
-[17:22:07] [Server thread/INFO]: Mason_Torres issued server command: /its ok
-[17:22:12] [Async Chat Thread - #40/INFO]: <owen_is_goateed> i have three empty buckets
-[17:22:15] [Async Chat Thread - #40/INFO]: <Skibidi_Cal> get plain wood so we could get some charcoal torches
-[17:22:22] [Async Chat Thread - #40/INFO]: <Mason_Torres> ok
-[17:22:29] [Server thread/INFO]: friend_ has made the advancement [Stone Age]
-[17:22:32] [Async Chat Thread - #40/INFO]: <Skibidi_Cal> stop
-[17:22:40] [Async Chat Thread - #40/INFO]: <owen_is_goateed> stop what
-[17:22:41] [Server thread/INFO]: owen_is_goateed issued server command: /
-[17:22:44] [Server thread/INFO]: Skibidi_Cal issued server command: /this is my room :(
-[17:22:44] [Async Chat Thread - #40/INFO]: <owen_is_goateed> ?
-[17:22:53] [Async Chat Thread - #40/INFO]: <Skibidi_Cal> this is my room :(
-[17:22:54] [Server thread/INFO]: ChickenEggs has made the advancement [Stone Age]
-[17:24:02] [Server thread/INFO]: friend_ has made the advancement [Monster Hunter]
-[17:25:38] [Server thread/INFO]: ChickenEggs has made the advancement [Sweet dreams]
-[17:25:58] [Async Chat Thread - #41/INFO]: <Mason_Torres> cal do u have my bed
-[17:26:24] [Async Chat Thread - #41/INFO]: <owen_is_goateed> get out of our house or die
-[17:26:28] [Async Chat Thread - #41/INFO]: <Killer_Nachos> stop stealing
-[17:26:48] [Async Chat Thread - #41/INFO]: <Mason_Torres> no tex just wanted to see what you had
-[17:26:52] [Async Chat Thread - #41/INFO]: <owen_is_goateed> chicken eggs give back the mutton
-[17:27:13] [Async Chat Thread - #41/INFO]: <Killer_Nachos> we need dimonds if you would like to trade
-[17:27:18] [Async Chat Thread - #41/INFO]: <Killer_Nachos> or obsidan
-[17:27:18] [Async Chat Thread - #41/INFO]: <Mason_Torres> it's cals
-[17:27:26] [Async Chat Thread - #41/INFO]: <owen_is_goateed> we will find you and kill u we r not joking around
-[17:27:31] [Async Chat Thread - #41/INFO]: <Mason_Torres> i have 1 diamonf
-[17:27:37] [Async Chat Thread - #41/INFO]: <hi_> Didn't he get it from our chest
-[17:27:41] [Async Chat Thread - #41/INFO]: <Mason_Torres> no
-[17:27:46] [Async Chat Thread - #41/INFO]: <owen_is_goateed> yes i believe so
-[17:27:49] [Async Chat Thread - #41/INFO]: <Mason_Torres> from our mine
-[17:28:01] [Async Chat Thread - #41/INFO]: <owen_is_goateed> how do you get meat from a mine?
-[17:28:02] [Async Chat Thread - #41/INFO]: <Mason_Torres> ill trade yopu
-[17:28:09] [Server thread/INFO]: Mason_Torres issued server command: /no diamonds
-[17:28:16] [Async Chat Thread - #41/INFO]: <Mason_Torres> no diamonds from mine
-[17:28:21] [Async Chat Thread - #41/INFO]: <Killer_Nachos> what do you want for dimonds
-[17:28:26] [Async Chat Thread - #41/INFO]: <Skibidi_Cal> who stole my beef from the furnace
-[17:28:41] [Async Chat Thread - #41/INFO]: <owen_is_goateed> they did it from us to!!
-[17:28:47] [Server thread/INFO]: Skibidi_Cal issued server command: /we want iron tools and armor and iron for diamonds
-[17:28:54] [Async Chat Thread - #41/INFO]: <owen_is_goateed> someone stole our muggon
-[17:28:58] [Async Chat Thread - #41/INFO]: <owen_is_goateed> mutten
-[17:29:05] [Async Chat Thread - #41/INFO]: <Skibidi_Cal> we want iron tools, armor, and ingots for the diamond
-[17:29:27] [Server thread/INFO]: hi_ lost connection: Disconnected
-[17:29:27] [Server thread/INFO]: hi_ left the game
-[17:29:28] [Async Chat Thread - #41/INFO]: <Killer_Nachos> we give you 5 iron for dimond
-[17:30:45] [Server thread/INFO]: Skibidi_Cal issued server command: /im cal
-[17:30:49] [Async Chat Thread - #42/INFO]: <Skibidi_Cal> im cal
-[17:30:53] [Async Chat Thread - #42/INFO]: <Skibidi_Cal> callan
-[17:30:58] [Server thread/INFO]: Skibidi_Cal issued server command: /r u tex or jack
-[17:31:00] [Async Chat Thread - #42/INFO]: <Mason_Torres> trade wor diamond
-[17:31:04] [Async Chat Thread - #42/INFO]: <Skibidi_Cal> are u tex
-[17:31:11] [Async Chat Thread - #42/INFO]: <Killer_Nachos> you want iron pants
-[17:31:23] [Async Chat Thread - #42/INFO]: <Mason_Torres> full iron
-[17:31:29] [Async Chat Thread - #42/INFO]: <Killer_Nachos> no
-[17:31:37] [Async Chat Thread - #42/INFO]: <Mason_Torres> ok then weapons
-[17:31:46] [Async Chat Thread - #42/INFO]: <Killer_Nachos> sowrd
-[17:31:53] [Async Chat Thread - #42/INFO]: <Mason_Torres> is it iron
-[17:32:05] [Async Chat Thread - #42/INFO]: <Killer_Nachos> pick iro
-[17:32:27] [Async Chat Thread - #42/INFO]: <Skibidi_Cal> we will take full iron armor and pickaxe for the diamond
-[17:32:34] [Server thread/INFO]: Mason_Torres issued server command: /wheres iron
-[17:32:38] [Async Chat Thread - #42/INFO]: <Killer_Nachos> no stealing
-[17:32:46] [Async Chat Thread - #42/INFO]: <Mason_Torres> i was looking for iron
+[20:42:07] [Server thread/INFO]: Starting minecraft server version 1.12.2
+[20:42:07] [Server thread/INFO]: Loading properties
+[20:42:07] [Server thread/INFO]: Default game type: SURVIVAL
+[20:42:07] [Server thread/INFO]: This server is running Paper version git-Paper-1620 (MC: 1.12.2) (Implementing API version 1.12.2-R0.1-SNAPSHOT)
+[20:42:08] [Server thread/INFO]: Debug logging is disabled
+[20:42:08] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[20:42:08] [Server thread/INFO]: Using 4 threads for Netty based IO
+[20:42:08] [Server thread/INFO]: Generating keypair
+[20:42:08] [Server thread/INFO]: Starting Minecraft server on *:25565
+[20:42:08] [Server thread/INFO]: Using epoll channel type
+[20:42:08] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[20:42:08] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[20:42:08] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[20:42:08] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[20:42:08] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[20:42:08] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[20:42:08] [Server thread/INFO]: Preparing level "world"
+[20:42:08] [Server thread/INFO]: -------- World Settings For [world] --------
+[20:42:08] [Server thread/INFO]: Mob Spawn Range: 4
+[20:42:08] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[20:42:08] [Server thread/INFO]: Cane Growth Modifier: 100%
+[20:42:08] [Server thread/INFO]: Melon Growth Modifier: 100%
+[20:42:08] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[20:42:08] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[20:42:08] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[20:42:08] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[20:42:08] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[20:42:08] [Server thread/INFO]: Vine Growth Modifier: 100%
+[20:42:08] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[20:42:08] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[20:42:08] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[20:42:08] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[20:42:08] [Server thread/INFO]: Random Lighting Updates: false
+[20:42:08] [Server thread/INFO]: Structure Info Saving: true
+[20:42:08] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[20:42:08] [Server thread/INFO]: Max TNT Explosions: 100
+[20:42:08] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[20:42:08] [Server thread/INFO]: View Distance: 5
+[20:42:08] [Server thread/INFO]: Item Despawn Rate: 6000
+[20:42:08] [Server thread/INFO]: Item Merge Radius: 2.5
+[20:42:08] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[20:42:08] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[20:42:08] [Server thread/INFO]: Experience Merge Radius: 3.0
+[20:42:08] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[20:42:08] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[20:42:09] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[20:42:09] [Server thread/INFO]: Mob Spawn Range: 4
+[20:42:09] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[20:42:09] [Server thread/INFO]: Cane Growth Modifier: 100%
+[20:42:09] [Server thread/INFO]: Melon Growth Modifier: 100%
+[20:42:09] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[20:42:09] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[20:42:09] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[20:42:09] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[20:42:09] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[20:42:09] [Server thread/INFO]: Vine Growth Modifier: 100%
+[20:42:09] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[20:42:09] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[20:42:09] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[20:42:09] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[20:42:09] [Server thread/INFO]: Random Lighting Updates: false
+[20:42:09] [Server thread/INFO]: Structure Info Saving: true
+[20:42:09] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[20:42:09] [Server thread/INFO]: Max TNT Explosions: 100
+[20:42:09] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[20:42:09] [Server thread/INFO]: View Distance: 5
+[20:42:09] [Server thread/INFO]: Item Despawn Rate: 6000
+[20:42:09] [Server thread/INFO]: Item Merge Radius: 2.5
+[20:42:09] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[20:42:09] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[20:42:09] [Server thread/INFO]: Experience Merge Radius: 3.0
+[20:42:09] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[20:42:09] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[20:42:09] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[20:42:09] [Server thread/INFO]: Mob Spawn Range: 4
+[20:42:09] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[20:42:09] [Server thread/INFO]: Cane Growth Modifier: 100%
+[20:42:09] [Server thread/INFO]: Melon Growth Modifier: 100%
+[20:42:09] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[20:42:09] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[20:42:09] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[20:42:09] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[20:42:09] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[20:42:09] [Server thread/INFO]: Vine Growth Modifier: 100%
+[20:42:09] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[20:42:09] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[20:42:09] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[20:42:09] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[20:42:09] [Server thread/INFO]: Random Lighting Updates: false
+[20:42:09] [Server thread/INFO]: Structure Info Saving: true
+[20:42:09] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[20:42:09] [Server thread/INFO]: Max TNT Explosions: 100
+[20:42:09] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[20:42:09] [Server thread/INFO]: View Distance: 5
+[20:42:09] [Server thread/INFO]: Item Despawn Rate: 6000
+[20:42:09] [Server thread/INFO]: Item Merge Radius: 2.5
+[20:42:09] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[20:42:09] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[20:42:09] [Server thread/INFO]: Experience Merge Radius: 3.0
+[20:42:09] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[20:42:09] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[20:42:09] [Server thread/INFO]: Preparing start region for level 0 (Seed: -3697982522966361062)
+[20:42:10] [Server thread/INFO]: Preparing spawn area: 13%
+[20:42:10] [Server thread/INFO]: Preparing start region for level 1 (Seed: -3697982522966361062)
+[20:42:10] [Server thread/INFO]: Preparing start region for level 2 (Seed: -3697982522966361062)
+[20:42:11] [Server thread/INFO]: Done (2.471s)! For help, type "help" or "?"
+[20:42:11] [Server thread/INFO]: Timings Reset
+[20:42:13] [User Authenticator #1/INFO]: UUID of player Fundy is 9d67f5ca-dd4b-33af-bfea-4530cf5a9b50
+[20:42:14] [Server thread/INFO]: Fundy[/0:0:0:0:0:0:0:1%0:34710] logged in with entity id 40 at ([world]-461.7292358466134, 70.0, 376.6711698081375)
+[20:42:28] [Server thread/INFO]: Fundy lost connection: Disconnected
+[20:42:28] [Server thread/INFO]: Fundy left the game
+[20:42:35] [User Authenticator #1/INFO]: UUID of player Fundy is 9d67f5ca-dd4b-33af-bfea-4530cf5a9b50
+[20:42:36] [Server thread/INFO]: Fundy[/0:0:0:0:0:0:0:1%0:55904] logged in with entity id 106 at ([world]-460.7477008261983, 70.0, 383.61017480897453)
+[20:44:30] [Server thread/INFO]: Fundy lost connection: Disconnected
+[20:44:30] [Server thread/INFO]: Fundy left the game
+[20:45:58] [User Authenticator #2/INFO]: UUID of player Fundy is 9d67f5ca-dd4b-33af-bfea-4530cf5a9b50
+[20:45:58] [Server thread/INFO]: Fundy[/0:0:0:0:0:0:0:1%0:48430] logged in with entity id 185 at ([world]-476.9471114394179, 69.9375, 353.01770622997645)
+[20:47:05] [User Authenticator #3/INFO]: UUID of player Loco_OCO is 03ba33f6-c649-3daf-b86f-c33c18457813
+[20:47:05] [Server thread/INFO]: Loco_OCO[/0:0:0:0:0:0:0:1%0:38166] logged in with entity id 332 at ([world]-213.5, 68.0, 260.5)
+[20:47:13] [Async Chat Thread - #0/INFO]: <Fundy> hi
+[20:47:41] [Async Chat Thread - #0/INFO]: <Fundy> come to -454 66 398
+[20:47:42] [Server thread/INFO]: Loco_OCO lost connection: Disconnected
+[20:47:42] [Server thread/INFO]: Loco_OCO left the game
+[20:48:43] [User Authenticator #4/INFO]: UUID of player Loco_OCO is 03ba33f6-c649-3daf-b86f-c33c18457813
+[20:48:43] [Server thread/INFO]: Loco_OCO[/0:0:0:0:0:0:0:1%0:48208] logged in with entity id 463 at ([world]-213.5, 68.0, 260.5)
+[20:48:57] [Async Chat Thread - #1/INFO]: <Fundy> come to -454 66 398
+[20:48:57] [Server thread/INFO]: Loco_OCO lost connection: Disconnected
+[20:48:57] [Server thread/INFO]: Loco_OCO left the game
+[21:03:33] [Server thread/INFO]: Fundy has made the advancement [Isn't It Iron Pick]
+[21:15:44] [Server thread/INFO]: Fundy has made the advancement [Monster Hunter]
+[21:26:13] [Server thread/INFO]: Fundy lost connection: Disconnected
+[21:26:13] [Server thread/INFO]: Fundy left the game
+[21:26:24] [Server thread/INFO]: Stopping the server
+[21:26:24] [Server thread/INFO]: Stopping server
+[21:26:24] [Server thread/INFO]: Saving players
+[21:26:24] [Server thread/INFO]: Saving worlds
+[21:26:24] [Server thread/INFO]: Saving chunks for level 'world'/overworld
+[21:26:24] [Server thread/INFO]: Saving chunks for level 'world_nether'/the_nether
+[21:26:24] [Server thread/INFO]: Saving chunks for level 'world_the_end'/the_end
