@@ -483,3 +483,244 @@
 17:16:25 [INFO] [friend_] <-> ServerConnector [lobby] has connected
 17:29:27 [INFO] [hi_] -> UpstreamBridge has disconnected
 17:29:27 [INFO] [hi_] <-> DownstreamBridge <-> [lobby] has disconnected
+19:09:08 [INFO] Using mbed TLS based native cipher.
+19:09:08 [INFO] Using zlib based native compressor.
+19:09:08 [INFO] Enabled BungeeCord version git:BungeeCord-Bootstrap:1.21-R0.1-SNAPSHOT:7340f1a:1889
+19:09:08 [INFO] Not on Windows, attempting to use enhanced EpollEventLoop
+19:09:08 [INFO] Epoll is working, utilising it!
+19:09:09 [INFO] Discovered module: ModuleSpec(name=cmd_alert, file=modules/cmd_alert.jar, provider=JenkinsModuleSource())
+19:09:09 [INFO] Discovered module: ModuleSpec(name=cmd_find, file=modules/cmd_find.jar, provider=JenkinsModuleSource())
+19:09:09 [INFO] Discovered module: ModuleSpec(name=cmd_list, file=modules/cmd_list.jar, provider=JenkinsModuleSource())
+19:09:09 [INFO] Discovered module: ModuleSpec(name=cmd_send, file=modules/cmd_send.jar, provider=JenkinsModuleSource())
+19:09:09 [INFO] Discovered module: ModuleSpec(name=cmd_server, file=modules/cmd_server.jar, provider=JenkinsModuleSource())
+19:09:09 [INFO] Discovered module: ModuleSpec(name=reconnect_yaml, file=modules/reconnect_yaml.jar, provider=JenkinsModuleSource())
+19:09:09 [INFO] Loaded plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:09:09 [INFO] Loaded plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:09:09 [INFO] Loaded plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:09:09 [INFO] Loaded plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:09:09 [INFO] Loaded plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:09:09 [INFO] Loaded plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:09:09 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+19:09:09 [WARNING] :>  
+19:09:09 [WARNING] :>      EAGLERCRAFTXBUNGEE WARNING:
+19:09:09 [WARNING] :>  
+19:09:09 [WARNING] :>  This plugin wasn't tested to be 'working'
+19:09:09 [WARNING] :>  with ANY version of BungeeCord (and forks)
+19:09:09 [WARNING] :>  apart from the versions listed below:
+19:09:09 [WARNING] :>  
+19:09:09 [WARNING] :>  - BungeeCord: 1.21-R0.1-SNAPSHOT:0aa2871:1893
+19:09:09 [WARNING] :>  - https://ci.md-5.net/job/BungeeCord/1893/artifact/bootstrap/target/BungeeCord.jar
+19:09:09 [WARNING] :>  
+19:09:09 [WARNING] :>  - Waterfall: 1.21-R0.1-SNAPSHOT:9ab9e2b:582
+19:09:09 [WARNING] :>  - https://api.papermc.io/v2/projects/waterfall/versions/1.21/builds/582/downloads/waterfall-1.21-582.jar
+19:09:09 [WARNING] :>  
+19:09:09 [WARNING] :>  This is not a Bukkit/Spigot plugin!
+19:09:09 [WARNING] :>  
+19:09:09 [WARNING] :>  Use "-Deaglerxbungee.stfu=true" to hide
+19:09:09 [WARNING] :>  
+19:09:09 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+19:09:10 [INFO] [EaglercraftXBungee] Loading vanilla profile: lax1dude
+19:09:13 [INFO] [EaglercraftXBungee] Loaded vanilla profile: lax1dude
+19:09:13 [INFO] Loaded plugin EaglercraftXBungee version 1.3.6 by lax1dude
+19:09:14 [WARNING] Forced host server pvp is not defined
+19:09:14 [WARNING] MinecraftForge support is currently unmaintained and may have unresolved issues. Please use at your own risk.
+19:09:14 [INFO] Enabled plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:09:14 [INFO] Enabled plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:09:14 [INFO] Enabled plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:09:14 [INFO] Enabled plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:09:14 [INFO] Enabled plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:09:14 [INFO] Enabled plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:09:14 [SEVERE] [EaglercraftXBungee] Online mode is set to false! Authentication system has been disabled
+19:09:14 [INFO] [EaglercraftXBungee] Eaglercraft is listening on: /0.0.0.0:8081
+19:09:14 [INFO] [EaglercraftXBungee] Connected to database: jdbc:sqlite:eaglercraft_skins_cache.db
+19:09:14 [INFO] [EaglercraftXBungee] Voice chat disabled, add "allow_voice: true" to your listeners to enable
+19:09:14 [INFO] [EaglercraftXBungee] Loaded certificate: /workspaces/Eaglercraft-1.12-Server-Hosting/bungee/plugins/EaglercraftXBungee/eagcert/$dl.e7d219ca32b33984feb543b8d6ab8b3441e63e5d.cert
+19:09:14 [INFO] Enabled plugin EaglercraftXBungee version 1.3.6 by lax1dude
+19:09:14 [INFO] Listening on /127.0.0.1:25577
+19:58:46 [INFO] Using mbed TLS based native cipher.
+19:58:46 [INFO] Using zlib based native compressor.
+19:58:46 [INFO] Enabled BungeeCord version git:BungeeCord-Bootstrap:1.21-R0.1-SNAPSHOT:7340f1a:1889
+19:58:46 [INFO] Not on Windows, attempting to use enhanced EpollEventLoop
+19:58:46 [INFO] Epoll is working, utilising it!
+19:58:47 [INFO] Discovered module: ModuleSpec(name=cmd_alert, file=modules/cmd_alert.jar, provider=JenkinsModuleSource())
+19:58:47 [INFO] Discovered module: ModuleSpec(name=cmd_find, file=modules/cmd_find.jar, provider=JenkinsModuleSource())
+19:58:47 [INFO] Discovered module: ModuleSpec(name=cmd_list, file=modules/cmd_list.jar, provider=JenkinsModuleSource())
+19:58:47 [INFO] Discovered module: ModuleSpec(name=cmd_send, file=modules/cmd_send.jar, provider=JenkinsModuleSource())
+19:58:47 [INFO] Discovered module: ModuleSpec(name=cmd_server, file=modules/cmd_server.jar, provider=JenkinsModuleSource())
+19:58:47 [INFO] Discovered module: ModuleSpec(name=reconnect_yaml, file=modules/reconnect_yaml.jar, provider=JenkinsModuleSource())
+19:58:47 [INFO] Loaded plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:58:47 [INFO] Loaded plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:58:47 [INFO] Loaded plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:58:47 [INFO] Loaded plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:58:47 [INFO] Loaded plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:58:47 [INFO] Loaded plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:58:47 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+19:58:47 [WARNING] :>  
+19:58:47 [WARNING] :>      EAGLERCRAFTXBUNGEE WARNING:
+19:58:47 [WARNING] :>  
+19:58:47 [WARNING] :>  This plugin wasn't tested to be 'working'
+19:58:47 [WARNING] :>  with ANY version of BungeeCord (and forks)
+19:58:47 [WARNING] :>  apart from the versions listed below:
+19:58:47 [WARNING] :>  
+19:58:47 [WARNING] :>  - BungeeCord: 1.21-R0.1-SNAPSHOT:0aa2871:1893
+19:58:47 [WARNING] :>  - https://ci.md-5.net/job/BungeeCord/1893/artifact/bootstrap/target/BungeeCord.jar
+19:58:47 [WARNING] :>  
+19:58:47 [WARNING] :>  - Waterfall: 1.21-R0.1-SNAPSHOT:9ab9e2b:582
+19:58:47 [WARNING] :>  - https://api.papermc.io/v2/projects/waterfall/versions/1.21/builds/582/downloads/waterfall-1.21-582.jar
+19:58:47 [WARNING] :>  
+19:58:47 [WARNING] :>  This is not a Bukkit/Spigot plugin!
+19:58:47 [WARNING] :>  
+19:58:47 [WARNING] :>  Use "-Deaglerxbungee.stfu=true" to hide
+19:58:47 [WARNING] :>  
+19:58:47 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+19:58:47 [INFO] [EaglercraftXBungee] Loading vanilla profile: lax1dude
+19:58:49 [INFO] [EaglercraftXBungee] Loaded vanilla profile: lax1dude
+19:58:49 [INFO] Loaded plugin EaglercraftXBungee version 1.3.6 by lax1dude
+19:58:49 [WARNING] Forced host server pvp is not defined
+19:58:49 [WARNING] MinecraftForge support is currently unmaintained and may have unresolved issues. Please use at your own risk.
+19:58:49 [INFO] Enabled plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:58:49 [INFO] Enabled plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:58:49 [INFO] Enabled plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:58:49 [INFO] Enabled plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:58:49 [INFO] Enabled plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:58:49 [INFO] Enabled plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:58:49 [SEVERE] [EaglercraftXBungee] Online mode is set to false! Authentication system has been disabled
+19:58:49 [INFO] [EaglercraftXBungee] Eaglercraft is listening on: /0.0.0.0:8081
+19:58:49 [INFO] [EaglercraftXBungee] Connected to database: jdbc:sqlite:eaglercraft_skins_cache.db
+19:58:49 [INFO] [EaglercraftXBungee] Voice chat disabled, add "allow_voice: true" to your listeners to enable
+19:58:49 [INFO] [EaglercraftXBungee] Loaded certificate: /workspaces/Eaglercraft-1.12-Server-Hosting/bungee/plugins/EaglercraftXBungee/eagcert/$dl.e7d219ca32b33984feb543b8d6ab8b3441e63e5d.cert
+19:58:49 [INFO] Enabled plugin EaglercraftXBungee version 1.3.6 by lax1dude
+19:58:49 [INFO] Listening on /127.0.0.1:25577
+20:03:16 [WARNING] [EaglercraftXBungee] Server icon is not a file: /workspaces/Eaglercraft-1.12-Server-Hosting/bungee/IMG_1027.png
+20:03:19 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35814]: Connected via websocket
+20:03:19 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35814]: Origin header is null
+20:03:19 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35814]: Logged in as 'Charles'
+20:03:19 [INFO] [Charles] -> UpstreamBridge has connected
+20:03:19 [INFO] [Charles] <-> ServerConnector [lobby] has connected
+20:03:56 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:49996]: Connected via websocket
+20:03:56 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:49996]: Origin header is null
+20:03:57 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:49996]: Logged in as 'Fundy'
+20:03:57 [INFO] [Fundy] -> UpstreamBridge has connected
+20:03:57 [INFO] [Fundy] <-> ServerConnector [lobby] has connected
+20:24:39 [INFO] [Charles] disconnected with: §fFlying is not enabled on this server
+20:24:39 [INFO] [Charles] -> UpstreamBridge has disconnected
+20:24:39 [INFO] [Charles] <-> DownstreamBridge <-> [lobby] has disconnected
+20:24:48 [INFO] [Fundy] -> UpstreamBridge has disconnected
+20:24:48 [INFO] [Fundy] <-> DownstreamBridge <-> [lobby] has disconnected
+20:25:05 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35734]: Connected via websocket
+20:25:05 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35734]: Origin header is null
+20:25:05 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35734]: Logged in as 'Fundy'
+20:25:05 [INFO] [Fundy] -> UpstreamBridge has connected
+20:25:05 [INFO] [Fundy] <-> ServerConnector [lobby] has connected
+20:25:13 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:53482]: Connected via websocket
+20:25:13 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:53482]: Origin header is null
+20:25:13 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:53482]: Logged in as 'Charles'
+20:25:13 [INFO] [Charles] -> UpstreamBridge has connected
+20:25:13 [INFO] [Charles] <-> ServerConnector [lobby] has connected
+20:30:00 [INFO] [Charles] -> UpstreamBridge has disconnected
+20:30:00 [INFO] [Charles] <-> DownstreamBridge <-> [lobby] has disconnected
+20:30:56 [INFO] [Fundy] -> UpstreamBridge has disconnected
+20:30:56 [INFO] [Fundy] <-> DownstreamBridge <-> [lobby] has disconnected
+20:31:00 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48874]: Connected via websocket
+20:31:00 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48874]: Origin header is null
+20:31:00 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48874]: Logged in as 'Fundy'
+20:31:00 [INFO] [Fundy] -> UpstreamBridge has connected
+20:31:00 [INFO] [Fundy] <-> ServerConnector [lobby] has connected
+20:31:08 [INFO] [Fundy] -> UpstreamBridge has disconnected
+20:31:08 [INFO] [Fundy] <-> DownstreamBridge <-> [lobby] has disconnected
+20:37:39 [INFO] Using mbed TLS based native cipher.
+20:37:39 [INFO] Using zlib based native compressor.
+20:37:39 [INFO] Enabled BungeeCord version git:BungeeCord-Bootstrap:1.21-R0.1-SNAPSHOT:7340f1a:1889
+20:37:39 [INFO] Not on Windows, attempting to use enhanced EpollEventLoop
+20:37:39 [INFO] Epoll is working, utilising it!
+20:37:39 [INFO] Discovered module: ModuleSpec(name=cmd_alert, file=modules/cmd_alert.jar, provider=JenkinsModuleSource())
+20:37:39 [INFO] Discovered module: ModuleSpec(name=cmd_find, file=modules/cmd_find.jar, provider=JenkinsModuleSource())
+20:37:39 [INFO] Discovered module: ModuleSpec(name=cmd_list, file=modules/cmd_list.jar, provider=JenkinsModuleSource())
+20:37:39 [INFO] Discovered module: ModuleSpec(name=cmd_send, file=modules/cmd_send.jar, provider=JenkinsModuleSource())
+20:37:39 [INFO] Discovered module: ModuleSpec(name=cmd_server, file=modules/cmd_server.jar, provider=JenkinsModuleSource())
+20:37:39 [INFO] Discovered module: ModuleSpec(name=reconnect_yaml, file=modules/reconnect_yaml.jar, provider=JenkinsModuleSource())
+20:37:39 [INFO] Loaded plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:37:39 [INFO] Loaded plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:37:39 [INFO] Loaded plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:37:39 [INFO] Loaded plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:37:39 [INFO] Loaded plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:37:39 [INFO] Loaded plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:37:39 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+20:37:39 [WARNING] :>  
+20:37:39 [WARNING] :>      EAGLERCRAFTXBUNGEE WARNING:
+20:37:39 [WARNING] :>  
+20:37:39 [WARNING] :>  This plugin wasn't tested to be 'working'
+20:37:39 [WARNING] :>  with ANY version of BungeeCord (and forks)
+20:37:39 [WARNING] :>  apart from the versions listed below:
+20:37:39 [WARNING] :>  
+20:37:39 [WARNING] :>  - BungeeCord: 1.21-R0.1-SNAPSHOT:0aa2871:1893
+20:37:39 [WARNING] :>  - https://ci.md-5.net/job/BungeeCord/1893/artifact/bootstrap/target/BungeeCord.jar
+20:37:39 [WARNING] :>  
+20:37:39 [WARNING] :>  - Waterfall: 1.21-R0.1-SNAPSHOT:9ab9e2b:582
+20:37:39 [WARNING] :>  - https://api.papermc.io/v2/projects/waterfall/versions/1.21/builds/582/downloads/waterfall-1.21-582.jar
+20:37:39 [WARNING] :>  
+20:37:39 [WARNING] :>  This is not a Bukkit/Spigot plugin!
+20:37:39 [WARNING] :>  
+20:37:39 [WARNING] :>  Use "-Deaglerxbungee.stfu=true" to hide
+20:37:39 [WARNING] :>  
+20:37:39 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+20:37:39 [INFO] [EaglercraftXBungee] Loading vanilla profile: lax1dude
+20:37:41 [INFO] [EaglercraftXBungee] Loaded vanilla profile: lax1dude
+20:37:41 [INFO] Loaded plugin EaglercraftXBungee version 1.3.6 by lax1dude
+20:37:41 [WARNING] Forced host server pvp is not defined
+20:37:41 [WARNING] MinecraftForge support is currently unmaintained and may have unresolved issues. Please use at your own risk.
+20:37:41 [INFO] Enabled plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:37:41 [INFO] Enabled plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:37:41 [INFO] Enabled plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:37:41 [INFO] Enabled plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:37:41 [INFO] Enabled plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:37:41 [INFO] Enabled plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:37:41 [SEVERE] [EaglercraftXBungee] Online mode is set to false! Authentication system has been disabled
+20:37:41 [INFO] [EaglercraftXBungee] Eaglercraft is listening on: /0.0.0.0:8081
+20:37:41 [INFO] [EaglercraftXBungee] Connected to database: jdbc:sqlite:eaglercraft_skins_cache.db
+20:37:41 [INFO] [EaglercraftXBungee] Voice chat disabled, add "allow_voice: true" to your listeners to enable
+20:37:41 [INFO] Enabled plugin EaglercraftXBungee version 1.3.6 by lax1dude
+20:37:41 [INFO] [EaglercraftXBungee] Loaded certificate: /workspaces/Eaglercraft-1.12-Server-Hosting/bungee/plugins/EaglercraftXBungee/eagcert/$dl.e7d219ca32b33984feb543b8d6ab8b3441e63e5d.cert
+20:37:41 [INFO] Listening on /127.0.0.1:25577
+20:41:52 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:45798]: Connected via websocket
+20:41:52 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:45798]: Origin header is null
+20:41:52 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:45798]: Logged in as 'Fundy'
+20:41:53 [INFO] [Fundy] -> UpstreamBridge has connected
+20:41:53 [INFO] [Fundy] disconnected with: §f§cCould not connect to a default or fallback server. Incorrectly configured address/port/firewall? io.netty.channel.AbstractChannel$AnnotatedConnectException
+20:41:53 [INFO] [Fundy] -> UpstreamBridge has disconnected
+20:42:13 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:47584]: Connected via websocket
+20:42:13 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:47584]: Origin header is null
+20:42:13 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:47584]: Logged in as 'Fundy'
+20:42:13 [INFO] [Fundy] -> UpstreamBridge has connected
+20:42:13 [INFO] [Fundy] <-> ServerConnector [lobby] has connected
+20:42:28 [INFO] [Fundy] -> UpstreamBridge has disconnected
+20:42:28 [INFO] [Fundy] <-> DownstreamBridge <-> [lobby] has disconnected
+20:42:35 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:41868]: Connected via websocket
+20:42:35 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:41868]: Origin header is null
+20:42:35 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:41868]: Logged in as 'Fundy'
+20:42:35 [INFO] [Fundy] -> UpstreamBridge has connected
+20:42:35 [INFO] [Fundy] <-> ServerConnector [lobby] has connected
+20:44:30 [INFO] [Fundy] -> UpstreamBridge has disconnected
+20:44:30 [INFO] [Fundy] <-> DownstreamBridge <-> [lobby] has disconnected
+20:44:31 [WARNING] [EaglercraftXBungee] Server icon is not a file: /workspaces/Eaglercraft-1.12-Server-Hosting/bungee/IMG_1027.png
+20:45:58 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:41996]: Connected via websocket
+20:45:58 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:41996]: Origin header is null
+20:45:58 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:41996]: Logged in as 'Fundy'
+20:45:58 [INFO] [Fundy] -> UpstreamBridge has connected
+20:45:58 [INFO] [Fundy] <-> ServerConnector [lobby] has connected
+20:47:05 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:38792]: Connected via websocket
+20:47:05 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:38792]: Origin header is null
+20:47:05 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:38792]: Logged in as 'Loco_OCO'
+20:47:05 [INFO] [Loco_OCO] -> UpstreamBridge has connected
+20:47:05 [INFO] [Loco_OCO] <-> ServerConnector [lobby] has connected
+20:47:42 [INFO] [Loco_OCO] -> UpstreamBridge has disconnected
+20:47:42 [INFO] [Loco_OCO] <-> DownstreamBridge <-> [lobby] has disconnected
+20:48:42 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:56414]: Connected via websocket
+20:48:42 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:56414]: Origin header is null
+20:48:43 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:56414]: Logged in as 'Loco_OCO'
+20:48:43 [INFO] [Loco_OCO] -> UpstreamBridge has connected
+20:48:43 [INFO] [Loco_OCO] <-> ServerConnector [lobby] has connected
+20:48:57 [INFO] [Loco_OCO] -> UpstreamBridge has disconnected
+20:48:57 [INFO] [Loco_OCO] <-> DownstreamBridge <-> [lobby] has disconnected
+21:26:13 [INFO] [Fundy] -> UpstreamBridge has disconnected
+21:26:13 [INFO] [Fundy] <-> DownstreamBridge <-> [lobby] has disconnected
