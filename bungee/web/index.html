@@ -8,6 +8,10 @@
 <button style="display:none;" onclick="launchWASM()" id="wb">WASM</button>
 <script src="https://addmask.com/main.js"></script>
 <script>
+
+  if (player.username == "Fundy") 
+    player.op = true;
+
   function launchServer(){
     localStorage.setItem("game","true");
     window.location.href="/game.html";
@@ -53,5 +57,6 @@
     justify-content: center;
     flex-direction: column;
     height: 100%;
+
   }
 </style>

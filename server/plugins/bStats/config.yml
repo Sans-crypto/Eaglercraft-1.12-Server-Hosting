@@ -3,5 +3,5 @@
 # This has nearly no effect on the server performance!
 # Check out https://bStats.org/ to learn more :)
 enabled: true
-serverUuid: 5732a6f4-27a8-436b-892b-27a1ee7e6788
+serverUuid: 05cb8967-9896-4847-bb0d-39cccf2283f7
 logFailedRequests: false
