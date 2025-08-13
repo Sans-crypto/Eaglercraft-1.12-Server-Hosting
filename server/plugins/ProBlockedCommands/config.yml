@@ -1,0 +1,43 @@
+# 
+# Plugin by maurittoh reviews 1.8  #								   #	
+# Command Blocker By iTzMaurittohBJ_#								   #
+NO_PERMISSIONS: '&9&lNetwork&8&l >> &cNo Permission! Please contact an administrator.'
+BLOCK_COMMANDS:
+- /*
+- /pl
+- /plugins
+- /bukkit:plugins
+- /bukkit:pl
+- /bukkit:help
+- /bukkit:ver
+- /bukkit:?
+- /bukkit:null
+- /me
+- /?
+- /help
+- /minecraft:me
+- /minecraft:tell
+- /minecraft:op
+- /minecraft:pardon-ip
+- /minecraft:pardon
+- /op
+- /reload
+- /stop
+- /give
+- /gamemode
+- /fill
+- /set
+- /calculate
+- /eval
+- //eval
+- //calculate
+- //set
+- //wand
+- //worldedit:wand
+- /bc
+- /blockedcmd
+- /ubc
+ALLOWED_COMMANDS:
+- /save
+- /weather
+- /plugins

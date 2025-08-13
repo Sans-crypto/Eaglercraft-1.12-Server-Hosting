@@ -1,0 +1,69 @@
+name: ManePear's Scythe
+lore: []
+material: DIAMOND_AXE
+glow: false
+disableStack: false
+keepItemOnDeath: true
+canBeUsedOnlyByTheOwner: false
+cancelEventIfNotOwner: false
+onlyOwnerBlackListedActivators: []
+storeItemInfo: false
+unbreakable: false
+cancelEventIfNoPermission: false
+whitelistedWorlds: []
+config_5: true
+config_update: false
+usageFeatures:
+  usage: 1
+  isRefreshableClean: true
+  usageLimit: -1
+dropFeatures:
+  glowDrop: false
+  glowDropColor: WHITE
+  displayNameDrop: false
+enchantments:
+  enchantment0:
+    enchantment: DURABILITY
+    level: 9999
+  enchantment1:
+    enchantment: FIRE_ASPECT
+    level: 1
+  enchantment2:
+    enchantment: MENDING
+    level: 1
+  enchantment3:
+    enchantment: SWEEPING_EDGE
+    level: 3
+  enchantment4:
+    enchantment: DAMAGE_ALL
+    level: 15
+  enchantment5:
+    enchantment: DURABILITY
+    level: 1
+hiders:
+  hideEnchantments: false
+  hideUnbreakable: false
+  hideAttributes: false
+  hideUsage: false
+  hideDestroys: false
+  hidePlacedOn: false
+  hidePotionEffects: false
+giveFirstJoinFeatures:
+  giveFirstJoin: false
+  giveFirstJoinAmount: 1
+  giveFirstJoinSlot: 0
+restrictions:
+  locked-in-inventory: false
+variables:
+  var0:
+    variableName: var
+    type: STRING
+    isRefreshableClean: true
+    refreshTagDoNotEdit: ''
+activators: {}
+displayConditions:
+  playerConditions: {}
+  worldConditions: {}
+  itemConditions: {}
+  placeholdersConditions: {}
+  enableFeature: false

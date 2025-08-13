@@ -1,0 +1,8 @@
+BLOCK_OPS: true
+
+BLOCKED_COMMANDS:
+- /pl
+- /plugins
+- /bukkit:plugins
+- /bukkit:?
+- /?
