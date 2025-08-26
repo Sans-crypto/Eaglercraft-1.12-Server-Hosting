@@ -100,3 +100,5 @@ DestructableMaterials:
 - MATERIAL_NAME_HERE
 RegenDestructableBlocksAfter: -1
 DefaultResourcepack: https://www.dropbox.com/s/b04i5eqtqwrh5ub/QualityArmoryV1.0.40.zip?dl=1
+preventHiddenPlayers: true
+preventGunsInHoppers: true

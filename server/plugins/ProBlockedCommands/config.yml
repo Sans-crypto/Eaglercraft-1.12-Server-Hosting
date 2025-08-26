@@ -4,12 +4,7 @@
 NO_PERMISSIONS: '&9&lNetwork&8&l >> &cNo Permission! Please contact an administrator.'
 BLOCK_COMMANDS:
 - /*
-- /pl
-- /plugins
 - /bukkit:plugins
-- /bukkit:pl
-- /bukkit:help
-- /bukkit:ver
 - /bukkit:?
 - /bukkit:null
 - /me
@@ -24,16 +19,12 @@ BLOCK_COMMANDS:
 - /reload
 - /stop
 - /give
-- /gamemode
-- /fill
 - /set
 - /calculate
 - /eval
 - //eval
 - //calculate
 - //set
-- //wand
-- //worldedit:wand
 - /bc
 - /blockedcmd
 - /ubc
@@ -41,3 +32,5 @@ ALLOWED_COMMANDS:
 - /save
 - /weather
 - /plugins
+- /gamemode
+- /give

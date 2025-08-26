@@ -15,8 +15,9 @@ material: DIAMOND_AXE
 damage: 100
 durability: 1
 MiscType: SMOKE_GRENADES
-lastModifiedByQA: 1754942418862
+lastModifiedByQA: 1755534970369
 radius: 5
 weaponsounds: bulletmedium
 maxItemStack: 1
 ThrowSpeed: 1.5
+useModernParticles: false

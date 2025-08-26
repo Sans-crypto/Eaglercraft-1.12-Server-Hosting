@@ -1,5 +1,17 @@
 [
   {
+    "uuid": "56998b2e-21a2-3122-aff2-1a62e0c09cb5",
+    "name": "NCI053",
+    "level": 1,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "8819daa1-0059-3d61-9278-c7fd43288b8c",
+    "name": "EaglerYeer1875",
+    "level": 1,
+    "bypassesPlayerLimit": false
+  },
+  {
     "uuid": "75c58bd3-fc0d-3b2f-b287-7ef456b120b4",
     "name": "ManePear",
     "level": 1,

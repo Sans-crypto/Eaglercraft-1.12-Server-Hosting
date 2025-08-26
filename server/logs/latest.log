@@ -1,340 +1,364 @@
-[18:07:07] [Server thread/INFO]: Starting minecraft server version 1.12.2
-[18:07:07] [Server thread/INFO]: Loading properties
-[18:07:07] [Server thread/WARN]: You specified a resource pack without providing a sha1 hash. Pack will be updated on the client only if you change the name of the pack.
-[18:07:07] [Server thread/INFO]: Default game type: SURVIVAL
-[18:07:07] [Server thread/INFO]: This server is running Paper version git-Paper-1620 (MC: 1.12.2) (Implementing API version 1.12.2-R0.1-SNAPSHOT)
-[18:07:07] [Server thread/INFO]: Debug logging is disabled
-[18:07:07] [Server thread/INFO]: Server Ping Player Sample Count: 12
-[18:07:07] [Server thread/INFO]: Using 4 threads for Netty based IO
-[18:07:07] [Server thread/INFO]: Generating keypair
-[18:07:07] [Server thread/INFO]: Starting Minecraft server on *:25565
-[18:07:07] [Server thread/INFO]: Using epoll channel type
-[18:07:07] [Server thread/INFO]: Set PluginClassLoader as parallel capable
-[18:07:08] [Server thread/INFO]: [LegacyTools] Loading LegacyTools v0.1-BETA
-[18:07:08] [Server thread/INFO]: [BlockedCmds] Loading BlockedCmds v2.1.4
-[18:07:08] [Server thread/INFO]: [voicechat] Loading voicechat v2.5.36
-[18:07:08] [Server thread/INFO]: [WorldEdit] Loading WorldEdit v6.1.9;caf0ad9
-[18:07:08] [Server thread/INFO]: [DoubleJump] Loading DoubleJump v1.0
-[18:07:08] [Server thread/INFO]: [ClearLag] Loading ClearLag v3.2.2
-[18:07:08] [Server thread/INFO]: [PlayerKits2] Loading PlayerKits2 v1.18.4
-[18:07:08] [Server thread/INFO]: [NBTAPI] Loading NBTAPI v2.15.1
-[18:07:08] [Server thread/INFO]: [NBTAPI] [NBTAPI] Found Minecraft: v1_12_R1! Trying to find NMS support
-[18:07:08] [Server thread/INFO]: [NBTAPI] [NBTAPI] NMS support 'MC1_12_R1' loaded!
-[18:07:08] [Server thread/INFO]: [NBTAPI] [NBTAPI] Using the plugin 'NBTAPI' to create a bStats instance!
-[18:07:08] [Server thread/INFO]: [ProBlockedCommands] Loading ProBlockedCommands v1.9
-[18:07:08] [Server thread/INFO]: [WorldGuard] Loading WorldGuard v6.2.1;84bc322
-[18:07:08] [Server thread/INFO]: [QualityArmory] Loading QualityArmory v2.0.21
-[18:07:08] [Server thread/INFO]: [SCore] Loading SCore v5.25.8.7
-[18:07:08] [Server thread/INFO]: [OpenAudioMc] Loading OpenAudioMc v6.10.14
-[18:07:08] [Server thread/INFO]: [ExecutableItems] Loading ExecutableItems v7.25.8.7
-[18:07:08] [Server thread/INFO]: [SilkSpawners] Loading SilkSpawners v8.3.0
-[18:07:08] [Server thread/INFO]: [EconomyShopGUI] Loading EconomyShopGUI v6.14.4
-[18:07:08] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
-[18:07:08] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[18:07:08] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
-[18:07:08] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[18:07:08] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
-[18:07:08] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
-[18:07:08] [Server thread/INFO]: Preparing level "world"
-[18:07:08] [Server thread/INFO]: -------- World Settings For [world] --------
-[18:07:08] [Server thread/INFO]: Mob Spawn Range: 4
-[18:07:08] [Server thread/INFO]: Cactus Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: Cane Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: Melon Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: Mushroom Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: Sapling Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: Wheat Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: NetherWart Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: Vine Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: Cocoa Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
-[18:07:08] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
-[18:07:08] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
-[18:07:08] [Server thread/INFO]: Random Lighting Updates: false
-[18:07:08] [Server thread/INFO]: Structure Info Saving: true
-[18:07:08] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
-[18:07:08] [Server thread/INFO]: Max TNT Explosions: 100
-[18:07:08] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[18:07:08] [Server thread/INFO]: View Distance: 5
-[18:07:08] [Server thread/INFO]: Item Despawn Rate: 6000
-[18:07:08] [Server thread/INFO]: Item Merge Radius: 2.5
-[18:07:08] [Server thread/INFO]: Arrow Despawn Rate: 1200
-[18:07:08] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[18:07:08] [Server thread/INFO]: Experience Merge Radius: 3.0
-[18:07:08] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
-[18:07:08] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
-[18:07:08] [Server thread/INFO]: -------- World Settings For [world_nether] --------
-[18:07:08] [Server thread/INFO]: Mob Spawn Range: 4
-[18:07:08] [Server thread/INFO]: Cactus Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: Cane Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: Melon Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: Mushroom Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: Sapling Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: Wheat Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: NetherWart Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: Vine Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: Cocoa Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
-[18:07:08] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
-[18:07:08] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
-[18:07:08] [Server thread/INFO]: Random Lighting Updates: false
-[18:07:08] [Server thread/INFO]: Structure Info Saving: true
-[18:07:08] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
-[18:07:08] [Server thread/INFO]: Max TNT Explosions: 100
-[18:07:08] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[18:07:08] [Server thread/INFO]: View Distance: 5
-[18:07:08] [Server thread/INFO]: Item Despawn Rate: 6000
-[18:07:08] [Server thread/INFO]: Item Merge Radius: 2.5
-[18:07:08] [Server thread/INFO]: Arrow Despawn Rate: 1200
-[18:07:08] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[18:07:08] [Server thread/INFO]: Experience Merge Radius: 3.0
-[18:07:08] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
-[18:07:08] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
-[18:07:08] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
-[18:07:08] [Server thread/INFO]: Mob Spawn Range: 4
-[18:07:08] [Server thread/INFO]: Cactus Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: Cane Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: Melon Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: Mushroom Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: Sapling Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: Wheat Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: NetherWart Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: Vine Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: Cocoa Growth Modifier: 100%
-[18:07:08] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
-[18:07:08] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
-[18:07:08] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
-[18:07:08] [Server thread/INFO]: Random Lighting Updates: false
-[18:07:08] [Server thread/INFO]: Structure Info Saving: true
-[18:07:08] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
-[18:07:08] [Server thread/INFO]: Max TNT Explosions: 100
-[18:07:08] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[18:07:08] [Server thread/INFO]: View Distance: 5
-[18:07:08] [Server thread/INFO]: Item Despawn Rate: 6000
-[18:07:08] [Server thread/INFO]: Item Merge Radius: 2.5
-[18:07:08] [Server thread/INFO]: Arrow Despawn Rate: 1200
-[18:07:08] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[18:07:08] [Server thread/INFO]: Experience Merge Radius: 3.0
-[18:07:08] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
-[18:07:08] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
-[18:07:09] [Server thread/INFO]: Preparing start region for level 0 (Seed: 1074889022338015754)
-[18:07:09] [Thread-4/INFO]: [NBTAPI] [NBTAPI] The NBT-API seems to be up-to-date!
-[18:07:10] [Server thread/INFO]: Preparing spawn area: 1%
-[18:07:10] [Server thread/INFO]: Preparing start region for level 1 (Seed: 1074889022338015754)
-[18:07:10] [Server thread/INFO]: Preparing start region for level 2 (Seed: 1074889022338015754)
-[18:07:10] [Server thread/INFO]: [LegacyTools] Enabling LegacyTools v0.1-BETA
-[18:07:10] [Server thread/INFO]: [BlockedCmds] Enabling BlockedCmds v2.1.4
-[18:07:10] [Server thread/INFO]: ======== Enabling BlockedCmds... ========
-[18:07:10] [Server thread/INFO]: ======== ENABLED BlockedCmds (4ms) ========
-[18:07:10] [Server thread/INFO]: [voicechat] Enabling voicechat v2.5.36
-[18:07:10] [Server thread/INFO]: [voicechat] Initializing compatibility for version 1.12.2-R0.1
-[18:07:10] [Server thread/INFO]: [voicechat] Compatibility version 18
-[18:07:10] [Server thread/WARN]: [voicechat] Commodore command completion is not supported
-[18:07:10] [Server thread/INFO]: [WorldEdit] Enabling WorldEdit v6.1.9;caf0ad9
-[18:07:11] [Server thread/INFO]: WEPIF: Using the Bukkit Permissions API.
-[18:07:11] [Server thread/INFO]: [WorldEdit] Using com.sk89q.worldedit.bukkit.adapter.impl.Spigot_v1_12_R2 as the Bukkit adapter
-[18:07:11] [Server thread/INFO]: [DoubleJump] Enabling DoubleJump v1.0
-[18:07:11] [Server thread/INFO]: [ClearLag] Enabling ClearLag v3.2.2
-[18:07:11] [Server thread/INFO]: [ClearLag] Using version-adapter: LegacyVersionAdapter
-[18:07:11] [Server thread/INFO]: [ClearLag] Loading modules...
-[18:07:11] [Server thread/INFO]: [ClearLag] Modules enabed, loading config values
-[18:07:11] [Server thread/INFO]: [ClearLag] Modules have been loaded!
-[18:07:11] [Thread-7/INFO]: [ClearLag] Checking for updates compatible with your bukkit version [1.12]...
-[18:07:11] [Server thread/INFO]: [ClearLag] Clearlag is now enabled!
-[18:07:11] [Server thread/INFO]: [PlayerKits2] Enabling PlayerKits2 v1.18.4
-[18:07:11] [Server thread/INFO]: [PlayerKits²] Has been enabled! Version: 1.18.4
-[18:07:11] [Server thread/INFO]: [PlayerKits²] Thanks for using my plugin!   ~Ajneb97
-[18:07:11] [Thread-7/INFO]: [ClearLag] No updates found!
-[18:07:11] [Server thread/INFO]: [NBTAPI] Enabling NBTAPI v2.15.1
-[18:07:11] [Server thread/INFO]: [NBTAPI] Checking bindings...
-[18:07:11] [Server thread/INFO]: [NBTAPI] All Classes were able to link!
-[18:07:11] [Server thread/INFO]: [NBTAPI] All Methods were able to link!
-[18:07:11] [Server thread/INFO]: [NBTAPI] Running NBT reflection test...
-[18:07:12] [Server thread/INFO]: [NBTAPI] Success! This version of NBT-API is compatible with your server.
-[18:07:12] [Server thread/INFO]: [ProBlockedCommands] Enabling ProBlockedCommands v1.9
-[18:07:12] [Server thread/INFO]: [ProBlockedCommands] --------------------------------------------------
-[18:07:12] [Server thread/INFO]: [ProBlockedCommands] >> ProBlockCommands is enabled 
-[18:07:12] [Server thread/INFO]: [ProBlockedCommands] >> Plugin version 1.8 is New :D
-[18:07:12] [Server thread/INFO]: [ProBlockedCommands] >> ProBlockCommands plugin by iTzMaurittohBJ_
-[18:07:12] [Server thread/INFO]: [ProBlockedCommands] >> Dev Official iTzMaurittohBJ_  // Maurittoh Suarez BJ
-[18:07:12] [Server thread/INFO]: [ProBlockedCommands] --------------------------------------------------
-[18:07:12] [Server thread/INFO]: [WorldGuard] Enabling WorldGuard v6.2.1;84bc322
-[18:07:12] [Server thread/INFO]: [WorldGuard] (world) TNT ignition is PERMITTED.
-[18:07:12] [Server thread/INFO]: [WorldGuard] (world) Lighters are PERMITTED.
-[18:07:12] [Server thread/INFO]: [WorldGuard] (world) Lava fire is blocked.
-[18:07:12] [Server thread/INFO]: [WorldGuard] (world) Fire spread is UNRESTRICTED.
-[18:07:12] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world'
-[18:07:12] [Server thread/INFO]: [WorldGuard] (world_nether) TNT ignition is PERMITTED.
-[18:07:12] [Server thread/INFO]: [WorldGuard] (world_nether) Lighters are PERMITTED.
-[18:07:12] [Server thread/INFO]: [WorldGuard] (world_nether) Lava fire is blocked.
-[18:07:12] [Server thread/INFO]: [WorldGuard] (world_nether) Fire spread is UNRESTRICTED.
-[18:07:12] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_nether'
-[18:07:12] [Server thread/INFO]: [WorldGuard] (world_the_end) TNT ignition is PERMITTED.
-[18:07:12] [Server thread/INFO]: [WorldGuard] (world_the_end) Lighters are PERMITTED.
-[18:07:12] [Server thread/INFO]: [WorldGuard] (world_the_end) Lava fire is blocked.
-[18:07:12] [Server thread/INFO]: [WorldGuard] (world_the_end) Fire spread is UNRESTRICTED.
-[18:07:12] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_the_end'
-[18:07:12] [Server thread/INFO]: [WorldGuard] Loading region data...
-[18:07:12] [Server thread/INFO]: [QualityArmory] Enabling QualityArmory v2.0.21
-[18:07:12] [Server thread/INFO]: [NBTAPI] [NBTAPI] Found Minecraft: v1_12_R1! Trying to find NMS support
-[18:07:12] [Server thread/INFO]: [NBTAPI] [NBTAPI] NMS support 'MC1_12_R1' loaded!
-[18:07:12] [Server thread/INFO]: [NBTAPI] [NBTAPI] Using the plugin 'QualityArmory' to create a bStats instance!
-[18:07:12] [Server thread/INFO]: [QualityArmory] -Loaded 11 Ammo types.
-[18:07:12] [Server thread/INFO]: [QualityArmory] -Loaded 8 Misc.
-[18:07:12] [Server thread/INFO]: [QualityArmory] -Loaded 64 Gun types.
-[18:07:12] [Server thread/INFO]: [QualityArmory] -Loading Attachment: p30silenced
-[18:07:12] [Server thread/INFO]: [QualityArmory] -Loading Attachment: awpasiimov
-[18:07:12] [Server thread/INFO]: [QualityArmory] -Loaded 2 Attachment types.
-[18:07:12] [Server thread/INFO]: [QualityArmory] -Loaded 4 Armor types.
-[18:07:13] [Server thread/INFO]: [SCore] Enabling SCore v5.25.8.7
-[18:07:13] [Server thread/INFO]: SCore The library part of SCore is initializing ... (by SCore)
-[18:07:13] [Server thread/INFO]: SCore ExecutableItems hooked !  (7.25.8.7) Load After
-[18:07:13] [Server thread/INFO]: SCore WorldGuard hooked !  (6.2.1;84bc322)  Load Before
-[18:07:13] [Server thread/INFO]: SCore NBTAPI hooked !  (2.15.1)  Load Before
-[18:07:13] [Server thread/INFO]: SCore WorldEdit hooked !  (6.1.9;caf0ad9)  Load Before
-[18:07:13] [Server thread/INFO]: SCore Locale setup: EN
-[18:07:13] [Server thread/INFO]: SCore Language of the editor setup on EN
-[18:07:13] [Server thread/INFO]: SCore will connect to the database hosted: In Local
-[18:07:13] [Server thread/INFO]: SCore Connection to the db...
-[18:07:13] [Server thread/INFO]: SCore will connect to the database hosted: In Local
-[18:07:13] [Server thread/INFO]: SCore Creating table SecurityOP if not exists...
-[18:07:13] [Server thread/INFO]: SCore Creating table Commands if not exists...
-[18:07:13] [Server thread/INFO]: SCore Creating table Cooldowns if not exists...
-[18:07:13] [Server thread/INFO]: SCore Creating table Commands Player if not exists...
-[18:07:13] [Server thread/INFO]: SCore Creating table Commands Entity if not exists...
-[18:07:13] [Server thread/INFO]: SCore Creating table Commands Block if not exists...
-[18:07:13] [Server thread/INFO]: SCore Creating table UsePerDay if not exists...
-[18:07:13] [Server thread/ERROR]: [SCore] Plugin SCore v5.25.8.7 has failed to register events for class com.ssomar.score.events.TESTEVENT because org/bukkit/event/player/PlayerInputEvent does not exist.
-[18:07:13] [Server thread/INFO]: SCore SCore loaded 0 delayed commands saved
-[18:07:13] [Server thread/INFO]: ================ SCore ================
-[18:07:13] [Server thread/INFO]: SCore is running on Paper or fork
-[18:07:13] [Server thread/INFO]: SCore Version of the server git-Paper-1620 (MC: 1.12.2) !
-[18:07:13] [Server thread/INFO]: SCore Language for in-game messages setup on EN
-[18:07:13] [Server thread/ERROR]: &cERROR, Couldn't load the Particle value of particlesType from config, value: SOUL_FIRE_FLAME &7&oSProjectile: PACK_2_06.(particles) &6>> Particles available: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html
-[18:07:13] [Server thread/ERROR]: &cERROR, Couldn't load the Particle value of particlesType from config, value: SOUL_FIRE_FLAME &7&oSProjectile: PACK_2_06.(particles) &6>> Particles available: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html
-[18:07:13] [Server thread/INFO]: SCore SCore loaded 1 variables from local files !
-[18:07:13] [Server thread/INFO]: ================ SCore ================
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] Enabling OpenAudioMc v6.10.14
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] Starting OpenAudioMc, build 1549 by Mats
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] Using the main config file..
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] Starting configuration module
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] Using the main config file..
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] Starting configuration module
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] Detected md_5 chat support, using default user adapter
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] Skipped 46/46 migrations.
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] ModuleLoaderService: Loading modules from /workspaces/Eaglercraft-1.12-Server-Hosting/server/plugins/OpenAudioMc/modules
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] Using networking class com.craftmend.openaudiomc.generic.networking.DefaultNetworkingService
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] Initializing connection service...
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] Starting authentication module
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] This server already has an account, skipping sign up.
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Adding spigot tables
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for Alias
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (alias<->Alias.java)
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for ClientDataStore
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (client_data_store<->ClientDataStore.java)
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for MojangProfile
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (mojang_profile<->MojangProfile.java)
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for RegionProperties
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (region_properties<->RegionProperties.java)
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for Speaker
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (speaker<->Speaker.java)
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for StoredWorldChunk
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (stored_world_chunk<->StoredWorldChunk.java)
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for TimedRegionProperties
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (timed_region_properties<->TimedRegionProperties.java)
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for MediaRule
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (media_rule<->MediaRule.java)
-[18:07:13] [Server thread/INFO]: [OpenAudioMc] [info] Initializing account details
-[18:07:14] [Server thread/INFO]: [OpenAudioMc] [info] The server is empty! ignoring voice chat.
-[18:07:14] [Server thread/INFO]: [OpenAudioMc] [info] Loading aliases...
-[18:07:14] [Server thread/INFO]: [OpenAudioMc] [info] Loaded 0 aliases
-[18:07:14] [Server thread/INFO]: [OpenAudioMc] [info] Detected version type: LEGACY
-[18:07:14] [Server thread/INFO]: [OpenAudioMc] [info] Enabling the 1.12 speaker system
-[18:07:14] [Server thread/INFO]: [OpenAudioMc] [info] Hooking speakers attempt 1..
-[18:07:14] [Server thread/INFO]: [OpenAudioMc] [info] Starting redstone speaker tick task with interval 5 ticks
-[18:07:14] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for Playlist
-[18:07:14] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (playlists<->Playlist.java)
-[18:07:14] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for PlaylistEntry
-[18:07:14] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (playlist_entries<->PlaylistEntry.java)
-[18:07:14] [Server thread/INFO]: [OpenAudioMc] [info] Loaded 0 media chunks from file.
-[18:07:14] [Server thread/INFO]: [OpenAudioMc] [info] Loading static voice channels..
-[18:07:14] [Server thread/INFO]: [OpenAudioMc] [info] Created static channel: survival
-[18:07:14] [Server thread/INFO]: [OpenAudioMc] [info] Created static channel: off-topic
-[18:07:14] [Server thread/INFO]: [OpenAudioMc] [info] Created static channel: staff-chat
-[18:07:14] [Server thread/INFO]: [OpenAudioMc] [info] Created static channel: admin-chat
-[18:07:14] [Server thread/INFO]: [OpenAudioMc] [info] Loaded 4 static voice channels
-[18:07:14] [Server thread/INFO]: [OpenAudioMc] [info] Plugin WorldGuard is already enabled, running handler
-[18:07:14] [Server thread/INFO]: [OpenAudioMc] [info] Turns out you have WorldGuard installed! enabling regions and the region tasks..
-[18:07:14] [Server thread/INFO]: [OpenAudioMc] [info] Scanning 0 regions for duplicates (out of 0 total regions)
-[18:07:14] [Server thread/INFO]: [OpenAudioMc] [info] No duplicate regions found, skipping cleanup...
-[18:07:14] [Server thread/INFO]: [OpenAudioMc] [info] Starting and loading took 6663MS
-[18:07:14] [Server thread/INFO]: [ExecutableItems] Enabling ExecutableItems v7.25.8.7
-[18:07:14] [Server thread/INFO]: ================ ExecutableItems ================
-[18:07:14] [Server thread/WARN]: [ExecutableItems] No pack found in the folder __textures__
-[18:07:19] [Server thread/INFO]: ExecutableItems Amount of Executable Items configurations loaded: 19
-[18:07:19] [Server thread/INFO]: ExecutableItems Items with display conditions :  
-[18:07:19] [Server thread/INFO]: ================ ExecutableItems ================
-[18:07:19] [Server thread/INFO]: [SilkSpawners] Enabling SilkSpawners v8.3.0
-[18:07:20] [Server thread/INFO]: [SilkSpawners] WorldGuard was found and support is enabled
-[18:07:20] [Server thread/INFO]: [SilkSpawners] Mimic was not found and support is disabled
-[18:07:20] [Server thread/INFO]: [SilkSpawners] Loading support for v1_12_R1
-[18:07:20] [Server thread/INFO]: [SilkSpawners] AutoUpdater is enabled and now running.
-[18:07:20] [Server thread/INFO]: [SilkSpawners] BarAPI is disabled due to config setting.
-[18:07:20] [Server thread/INFO]: [EconomyShopGUI] Enabling EconomyShopGUI v6.14.4
-[18:07:20] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Using lang-en.yml as language file
-[18:07:20] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Completed loading 16 section configs from /sections/
-[18:07:20] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Completed loading 16 shop configs from /shops/
-[18:07:20] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Updating Shop settings...
-[18:07:20] [Server thread/INFO]: [EconomyShopGUI] [WARN]: Failed to load default economy provider with reason 'Could not find Vault', trying to automatically find supported economy provider
-[18:07:20] [Server thread/INFO]: [EconomyShopGUI] [WARN]: ===================================================
-[18:07:20] [Server thread/INFO]: [EconomyShopGUI] [WARN]:  
-[18:07:20] [Server thread/INFO]: [EconomyShopGUI] [WARN]: Failed to automatically load an available economy provider, this plugin requires one, disabling...
-[18:07:20] [Server thread/INFO]: [EconomyShopGUI] [WARN]: See a list of available economy providers on our wiki here: https://wiki.gpplugins.com/economyshopgui/file-configuration/config.yml#economy-provider
-[18:07:20] [Server thread/INFO]: [EconomyShopGUI] [WARN]:  
-[18:07:20] [Server thread/INFO]: [EconomyShopGUI] [WARN]: ===================================================
-[18:07:20] [Server thread/INFO]: [EconomyShopGUI] Disabling EconomyShopGUI v6.14.4
-[18:07:20] [Server thread/INFO]: Done (12.218s)! For help, type "help" or "?"
-[18:07:20] [Server thread/INFO]: Timings Reset
-[18:07:20] [Server thread/INFO]: [voicechat] Loading plugins
-[18:07:20] [Server thread/INFO]: [voicechat] Loaded 0 plugin(s)
-[18:07:20] [Server thread/INFO]: [voicechat] Initializing plugins
-[18:07:20] [Server thread/INFO]: [voicechat] Initialized 0 plugin(s)
-[18:07:20] [Craft Scheduler Thread - 2/INFO]: &e[SCore] [SQLITE_ERROR] SQL error or missing database (no such column: true)
-[18:07:20] [Server thread/WARN]: [voicechat] Running in offline mode - Voice chat encryption is not secure!
-[18:07:20] [Server thread/INFO]: [SilkSpawners] Result from AutoUpdater is: NO_UPDATE
-[18:07:20] [VoiceChatServerThread/INFO]: [voicechat] Voice chat server started at port 25565
-[18:07:20] [Craft Scheduler Thread - 2/INFO]: &e[SCore] [SQLITE_ERROR] SQL error or missing database (no such column: true)
-[18:08:42] [User Authenticator #1/INFO]: UUID of player ManePear is 75c58bd3-fc0d-3b2f-b287-7ef456b120b4
-[18:08:42] [Server thread/INFO]: ManePear[/0:0:0:0:0:0:0:1%0:52964] logged in with entity id 35 at ([world]-692.6999999880791, 57.0, 251.30000001192087)
-[18:09:00] [Server thread/INFO]: ManePear issued server command: /oa accept
-[18:09:01] [Craft Scheduler Thread - 2/INFO]: [OpenAudioMc] [info] Attempting to login to voice chat...
-[18:09:01] [OaVoiceWorker/INFO]: [OpenAudioMc] [info] Voice chat connected!
-[18:10:21] [Server thread/INFO]: Set ManePear's game mode to Creative Mode
-[18:10:45] [Server thread/INFO]: Set ManePear's game mode to Survival Mode
-[18:11:14] [Server thread/INFO]: ManePear has made the advancement [Acquire Hardware]
-[18:13:23] [Server thread/INFO]: ManePear lost connection: Disconnected
-[18:13:23] [Server thread/INFO]: [voicechat] Disconnecting client ManePear
-[18:13:23] [Server thread/INFO]: ManePear left the game
-[18:18:21] [EventThread/INFO]: [OpenAudioMc] [info] The server closed the primary connection, but we were already aware of this. Ignoring.
-[20:04:12] [User Authenticator #2/INFO]: UUID of player ManePear is 75c58bd3-fc0d-3b2f-b287-7ef456b120b4
-[20:04:12] [Server thread/INFO]: ManePear[/0:0:0:0:0:0:0:1%0:45264] logged in with entity id 278 at ([world]-664.3000000119209, 72.0, 235.30000001192093)
-[20:04:18] [Craft Scheduler Thread - 54/INFO]: [OpenAudioMc] [info] Attempting to login to voice chat...
-[20:04:18] [OaVoiceWorker/INFO]: [OpenAudioMc] [info] Voice chat connected!
-[20:08:07] [Server thread/INFO]: Unknown command. Type "/help" for help.
-[20:08:14] [Server thread/INFO]: Set ManePear's game mode to Creative Mode
-[20:08:24] [Server thread/INFO]: ManePear issued server command: /clear
-[20:08:24] [Server thread/INFO]: [ManePear: Cleared the inventory of ManePear, removing 347 items]
-[20:09:12] [Server thread/INFO]: Set ManePear's game mode to Survival Mode
-[20:09:18] [EventThread/INFO]: [OpenAudioMc] [info] The server closed the primary connection, but we were already aware of this. Ignoring.
-[20:09:47] [Server thread/INFO]: Set ManePear's game mode to Creative Mode
-[20:09:53] [Server thread/INFO]: ManePear issued server command: /kill
-[20:09:53] [Server thread/ERROR]: Could not pass event PlayerDeathEvent to ExecutableItems v7.25.8.7
+[19:04:31] [Server thread/INFO]: Starting minecraft server version 1.12.2
+[19:04:31] [Server thread/INFO]: Loading properties
+[19:04:31] [Server thread/WARN]: You specified a resource pack without providing a sha1 hash. Pack will be updated on the client only if you change the name of the pack.
+[19:04:32] [Server thread/INFO]: Default game type: SURVIVAL
+[19:04:32] [Server thread/INFO]: This server is running Paper version git-Paper-1620 (MC: 1.12.2) (Implementing API version 1.12.2-R0.1-SNAPSHOT)
+[19:04:32] [Server thread/INFO]: Debug logging is disabled
+[19:04:32] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[19:04:32] [Server thread/INFO]: Using 4 threads for Netty based IO
+[19:04:32] [Server thread/INFO]: Generating keypair
+[19:04:32] [Server thread/INFO]: Starting Minecraft server on *:25565
+[19:04:32] [Server thread/INFO]: Using epoll channel type
+[19:04:33] [Server thread/INFO]: Set PluginClassLoader as parallel capable
+[19:04:33] [Server thread/INFO]: [LegacyTools] Loading LegacyTools v0.1-BETA
+[19:04:33] [Server thread/INFO]: [BlockedCmds] Loading BlockedCmds v2.1.4
+[19:04:33] [Server thread/INFO]: [voicechat] Loading voicechat v2.5.36
+[19:04:33] [Server thread/INFO]: [WorldEdit] Loading WorldEdit v6.1.9;caf0ad9
+[19:04:33] [Server thread/INFO]: [DoubleJump] Loading DoubleJump v1.0
+[19:04:33] [Server thread/INFO]: [ClearLag] Loading ClearLag v3.2.2
+[19:04:33] [Server thread/INFO]: [CrackShot] Loading CrackShot v0.98.13
+[19:04:33] [Server thread/INFO]: [PlayerKits2] Loading PlayerKits2 v1.18.4
+[19:04:33] [Server thread/INFO]: [NBTAPI] Loading NBTAPI v2.15.1
+[19:04:33] [Server thread/INFO]: [NBTAPI] [NBTAPI] Found Minecraft: v1_12_R1! Trying to find NMS support
+[19:04:33] [Server thread/INFO]: [NBTAPI] [NBTAPI] NMS support 'MC1_12_R1' loaded!
+[19:04:33] [Server thread/INFO]: [NBTAPI] [NBTAPI] Using the plugin 'NBTAPI' to create a bStats instance!
+[19:04:33] [Server thread/INFO]: [ProBlockedCommands] Loading ProBlockedCommands v1.9
+[19:04:33] [Server thread/INFO]: [HitFreeze] Loading HitFreeze v1.0
+[19:04:33] [Server thread/INFO]: [WorldGuard] Loading WorldGuard v6.2.1;84bc322
+[19:04:33] [Server thread/INFO]: [SCore] Loading SCore v5.25.8.7
+[19:04:33] [Server thread/INFO]: [OpenAudioMc] Loading OpenAudioMc v6.10.14
+[19:04:33] [Server thread/INFO]: [ExecutableItems] Loading ExecutableItems v7.25.8.7
+[19:04:33] [Server thread/INFO]: [SilkSpawners] Loading SilkSpawners v8.3.0
+[19:04:33] [Server thread/INFO]: [EconomyShopGUI] Loading EconomyShopGUI v6.14.4
+[19:04:33] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[19:04:33] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[19:04:33] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[19:04:33] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[19:04:33] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[19:04:33] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[19:04:33] [Server thread/INFO]: Preparing level "world"
+[19:04:33] [Server thread/INFO]: -------- World Settings For [world] --------
+[19:04:33] [Server thread/INFO]: Mob Spawn Range: 4
+[19:04:33] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:04:33] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:04:33] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:04:33] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:04:33] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:04:33] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:04:33] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:04:33] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:04:33] [Server thread/INFO]: Vine Growth Modifier: 100%
+[19:04:33] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[19:04:33] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[19:04:33] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:04:33] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[19:04:33] [Server thread/INFO]: Random Lighting Updates: false
+[19:04:33] [Server thread/INFO]: Structure Info Saving: true
+[19:04:33] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[19:04:33] [Server thread/INFO]: Max TNT Explosions: 100
+[19:04:33] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:04:33] [Server thread/INFO]: View Distance: 5
+[19:04:33] [Server thread/INFO]: Item Despawn Rate: 6000
+[19:04:33] [Server thread/INFO]: Item Merge Radius: 2.5
+[19:04:33] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:04:33] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:04:33] [Server thread/INFO]: Experience Merge Radius: 3.0
+[19:04:33] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:04:33] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:04:34] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[19:04:34] [Server thread/INFO]: Mob Spawn Range: 4
+[19:04:34] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:04:34] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:04:34] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:04:34] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:04:34] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:04:34] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:04:34] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:04:34] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:04:34] [Server thread/INFO]: Vine Growth Modifier: 100%
+[19:04:34] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[19:04:34] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[19:04:34] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:04:34] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[19:04:34] [Server thread/INFO]: Random Lighting Updates: false
+[19:04:34] [Server thread/INFO]: Structure Info Saving: true
+[19:04:34] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[19:04:34] [Server thread/INFO]: Max TNT Explosions: 100
+[19:04:34] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:04:34] [Server thread/INFO]: View Distance: 5
+[19:04:34] [Server thread/INFO]: Item Despawn Rate: 6000
+[19:04:34] [Server thread/INFO]: Item Merge Radius: 2.5
+[19:04:34] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:04:34] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:04:34] [Server thread/INFO]: Experience Merge Radius: 3.0
+[19:04:34] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:04:34] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:04:34] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[19:04:34] [Server thread/INFO]: Mob Spawn Range: 4
+[19:04:34] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:04:34] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:04:34] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:04:34] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:04:34] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:04:34] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:04:34] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:04:34] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:04:34] [Server thread/INFO]: Vine Growth Modifier: 100%
+[19:04:34] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[19:04:34] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[19:04:34] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:04:34] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[19:04:34] [Server thread/INFO]: Random Lighting Updates: false
+[19:04:34] [Server thread/INFO]: Structure Info Saving: true
+[19:04:34] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[19:04:34] [Server thread/INFO]: Max TNT Explosions: 100
+[19:04:34] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:04:34] [Server thread/INFO]: View Distance: 5
+[19:04:34] [Server thread/INFO]: Item Despawn Rate: 6000
+[19:04:34] [Server thread/INFO]: Item Merge Radius: 2.5
+[19:04:34] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:04:34] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:04:34] [Server thread/INFO]: Experience Merge Radius: 3.0
+[19:04:34] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:04:34] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:04:34] [Server thread/INFO]: Preparing start region for level 0 (Seed: 1074889022338015754)
+[19:04:35] [Server thread/INFO]: Preparing spawn area: 1%
+[19:04:35] [Server thread/INFO]: Preparing start region for level 1 (Seed: 1074889022338015754)
+[19:04:35] [Server thread/INFO]: Preparing start region for level 2 (Seed: 1074889022338015754)
+[19:04:35] [Thread-4/INFO]: [NBTAPI] [NBTAPI] The NBT-API seems to be up-to-date!
+[19:04:36] [Server thread/INFO]: [LegacyTools] Enabling LegacyTools v0.1-BETA
+[19:04:36] [Server thread/INFO]: [BlockedCmds] Enabling BlockedCmds v2.1.4
+[19:04:36] [Server thread/INFO]: ======== Enabling BlockedCmds... ========
+[19:04:36] [Server thread/INFO]: ======== ENABLED BlockedCmds (11ms) ========
+[19:04:36] [Server thread/INFO]: [voicechat] Enabling voicechat v2.5.36
+[19:04:36] [Server thread/INFO]: [voicechat] Initializing compatibility for version 1.12.2-R0.1
+[19:04:36] [Server thread/INFO]: [voicechat] Compatibility version 18
+[19:04:36] [Server thread/WARN]: [voicechat] Commodore command completion is not supported
+[19:04:36] [Server thread/INFO]: [WorldEdit] Enabling WorldEdit v6.1.9;caf0ad9
+[19:04:36] [Server thread/INFO]: WEPIF: Using the Bukkit Permissions API.
+[19:04:36] [Server thread/INFO]: [WorldEdit] Using com.sk89q.worldedit.bukkit.adapter.impl.Spigot_v1_12_R2 as the Bukkit adapter
+[19:04:36] [Server thread/INFO]: [DoubleJump] Enabling DoubleJump v1.0
+[19:04:36] [Server thread/INFO]: [ClearLag] Enabling ClearLag v3.2.2
+[19:04:36] [Server thread/INFO]: [ClearLag] Using version-adapter: LegacyVersionAdapter
+[19:04:36] [Server thread/INFO]: [ClearLag] Loading modules...
+[19:04:36] [Server thread/INFO]: [ClearLag] Modules enabed, loading config values
+[19:04:36] [Server thread/INFO]: [ClearLag] Modules have been loaded!
+[19:04:36] [Server thread/INFO]: [ClearLag] Clearlag is now enabled!
+[19:04:36] [Thread-7/INFO]: [ClearLag] Checking for updates compatible with your bukkit version [1.12]...
+[19:04:36] [Server thread/INFO]: [CrackShot] Enabling CrackShot v0.98.13
+[19:04:36] [Server thread/INFO]: [CrackShot] Gun-mode activated. Boop!
+[19:04:37] [Server thread/INFO]: [PlayerKits2] Enabling PlayerKits2 v1.18.4
+[19:04:37] [Thread-7/INFO]: [ClearLag] No updates found!
+[19:04:37] [Server thread/INFO]: [PlayerKits²] Has been enabled! Version: 1.18.4
+[19:04:37] [Server thread/INFO]: [PlayerKits²] Thanks for using my plugin!   ~Ajneb97
+[19:04:37] [Server thread/INFO]: [NBTAPI] Enabling NBTAPI v2.15.1
+[19:04:37] [Server thread/INFO]: [NBTAPI] Checking bindings...
+[19:04:37] [Server thread/INFO]: [NBTAPI] All Classes were able to link!
+[19:04:37] [Server thread/INFO]: [NBTAPI] All Methods were able to link!
+[19:04:37] [Server thread/INFO]: [NBTAPI] Running NBT reflection test...
+[19:04:38] [Server thread/INFO]: [NBTAPI] Success! This version of NBT-API is compatible with your server.
+[19:04:38] [Server thread/INFO]: [ProBlockedCommands] Enabling ProBlockedCommands v1.9
+[19:04:38] [Server thread/INFO]: [ProBlockedCommands] --------------------------------------------------
+[19:04:38] [Server thread/INFO]: [ProBlockedCommands] >> ProBlockCommands is enabled 
+[19:04:38] [Server thread/INFO]: [ProBlockedCommands] >> Plugin version 1.8 is New :D
+[19:04:38] [Server thread/INFO]: [ProBlockedCommands] >> ProBlockCommands plugin by iTzMaurittohBJ_
+[19:04:38] [Server thread/INFO]: [ProBlockedCommands] >> Dev Official iTzMaurittohBJ_  // Maurittoh Suarez BJ
+[19:04:38] [Server thread/INFO]: [ProBlockedCommands] --------------------------------------------------
+[19:04:38] [Server thread/INFO]: [HitFreeze] Enabling HitFreeze v1.0
+[19:04:38] [Server thread/INFO]: [WorldGuard] Enabling WorldGuard v6.2.1;84bc322
+[19:04:38] [Server thread/INFO]: [WorldGuard] (world) TNT ignition is PERMITTED.
+[19:04:38] [Server thread/INFO]: [WorldGuard] (world) Lighters are PERMITTED.
+[19:04:38] [Server thread/INFO]: [WorldGuard] (world) Lava fire is blocked.
+[19:04:38] [Server thread/INFO]: [WorldGuard] (world) Fire spread is UNRESTRICTED.
+[19:04:38] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world'
+[19:04:38] [Server thread/INFO]: [WorldGuard] (world_nether) TNT ignition is PERMITTED.
+[19:04:38] [Server thread/INFO]: [WorldGuard] (world_nether) Lighters are PERMITTED.
+[19:04:38] [Server thread/INFO]: [WorldGuard] (world_nether) Lava fire is blocked.
+[19:04:38] [Server thread/INFO]: [WorldGuard] (world_nether) Fire spread is UNRESTRICTED.
+[19:04:38] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_nether'
+[19:04:38] [Server thread/INFO]: [WorldGuard] (world_the_end) TNT ignition is PERMITTED.
+[19:04:38] [Server thread/INFO]: [WorldGuard] (world_the_end) Lighters are PERMITTED.
+[19:04:38] [Server thread/INFO]: [WorldGuard] (world_the_end) Lava fire is blocked.
+[19:04:38] [Server thread/INFO]: [WorldGuard] (world_the_end) Fire spread is UNRESTRICTED.
+[19:04:38] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_the_end'
+[19:04:38] [Server thread/INFO]: [WorldGuard] Loading region data...
+[19:04:38] [Server thread/INFO]: [SCore] Enabling SCore v5.25.8.7
+[19:04:38] [Server thread/INFO]: SCore The library part of SCore is initializing ... (by SCore)
+[19:04:38] [Server thread/INFO]: SCore ExecutableItems hooked !  (7.25.8.7) Load After
+[19:04:38] [Server thread/INFO]: SCore WorldGuard hooked !  (6.2.1;84bc322)  Load Before
+[19:04:38] [Server thread/INFO]: SCore NBTAPI hooked !  (2.15.1)  Load Before
+[19:04:38] [Server thread/INFO]: SCore WorldEdit hooked !  (6.1.9;caf0ad9)  Load Before
+[19:04:38] [Server thread/INFO]: SCore Locale setup: EN
+[19:04:38] [Server thread/INFO]: SCore Language of the editor setup on EN
+[19:04:38] [Server thread/INFO]: SCore will connect to the database hosted: In Local
+[19:04:38] [Server thread/INFO]: SCore Connection to the db...
+[19:04:38] [Server thread/INFO]: SCore will connect to the database hosted: In Local
+[19:04:38] [Server thread/INFO]: SCore Creating table SecurityOP if not exists...
+[19:04:38] [Server thread/INFO]: SCore Creating table Commands if not exists...
+[19:04:38] [Server thread/INFO]: SCore Creating table Cooldowns if not exists...
+[19:04:38] [Server thread/INFO]: SCore Creating table Commands Player if not exists...
+[19:04:38] [Server thread/INFO]: SCore Creating table Commands Entity if not exists...
+[19:04:38] [Server thread/INFO]: SCore Creating table Commands Block if not exists...
+[19:04:38] [Server thread/INFO]: SCore Creating table UsePerDay if not exists...
+[19:04:38] [Server thread/ERROR]: [SCore] Plugin SCore v5.25.8.7 has failed to register events for class com.ssomar.score.events.TESTEVENT because org/bukkit/event/player/PlayerInputEvent does not exist.
+[19:04:38] [Server thread/INFO]: SCore SCore loaded 0 delayed commands saved
+[19:04:38] [Server thread/INFO]: ================ SCore ================
+[19:04:38] [Server thread/INFO]: SCore is running on Paper or fork
+[19:04:38] [Server thread/INFO]: SCore Version of the server git-Paper-1620 (MC: 1.12.2) !
+[19:04:38] [Server thread/INFO]: SCore Language for in-game messages setup on EN
+[19:04:39] [Server thread/ERROR]: &cERROR, Couldn't load the Particle value of particlesType from config, value: SOUL_FIRE_FLAME &7&oSProjectile: PACK_2_06.(particles) &6>> Particles available: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html
+[19:04:39] [Server thread/ERROR]: &cERROR, Couldn't load the Particle value of particlesType from config, value: SOUL_FIRE_FLAME &7&oSProjectile: PACK_2_06.(particles) &6>> Particles available: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html
+[19:04:39] [Server thread/INFO]: SCore SCore loaded 1 variables from local files !
+[19:04:39] [Server thread/INFO]: ================ SCore ================
+[19:04:39] [Server thread/INFO]: [OpenAudioMc] Enabling OpenAudioMc v6.10.14
+[19:04:39] [Server thread/INFO]: [OpenAudioMc] [info] Starting OpenAudioMc, build 1549 by Mats
+[19:04:39] [Server thread/INFO]: [OpenAudioMc] [info] Using the main config file..
+[19:04:39] [Server thread/INFO]: [OpenAudioMc] [info] Starting configuration module
+[19:04:39] [Server thread/INFO]: [OpenAudioMc] [info] Using the main config file..
+[19:04:39] [Server thread/INFO]: [OpenAudioMc] [info] Starting configuration module
+[19:04:39] [Server thread/INFO]: [OpenAudioMc] [info] Detected md_5 chat support, using default user adapter
+[19:04:40] [Server thread/INFO]: [OpenAudioMc] [info] Skipped 46/46 migrations.
+[19:04:40] [Server thread/INFO]: [OpenAudioMc] [info] ModuleLoaderService: Loading modules from /workspaces/Eaglercraft-1.12-Server-Hosting/server/plugins/OpenAudioMc/modules
+[19:04:40] [Server thread/INFO]: [OpenAudioMc] [info] Using networking class com.craftmend.openaudiomc.generic.networking.DefaultNetworkingService
+[19:04:40] [Server thread/INFO]: [OpenAudioMc] [info] Initializing connection service...
+[19:04:40] [Server thread/INFO]: [OpenAudioMc] [info] Starting authentication module
+[19:04:40] [Server thread/INFO]: [OpenAudioMc] [info] This server already has an account, skipping sign up.
+[19:04:40] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Adding spigot tables
+[19:04:40] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for Alias
+[19:04:40] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (alias<->Alias.java)
+[19:04:40] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for ClientDataStore
+[19:04:40] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (client_data_store<->ClientDataStore.java)
+[19:04:40] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for MojangProfile
+[19:04:40] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (mojang_profile<->MojangProfile.java)
+[19:04:40] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for RegionProperties
+[19:04:40] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (region_properties<->RegionProperties.java)
+[19:04:40] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for Speaker
+[19:04:40] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (speaker<->Speaker.java)
+[19:04:40] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for StoredWorldChunk
+[19:04:40] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (stored_world_chunk<->StoredWorldChunk.java)
+[19:04:40] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for TimedRegionProperties
+[19:04:40] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (timed_region_properties<->TimedRegionProperties.java)
+[19:04:40] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for MediaRule
+[19:04:40] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (media_rule<->MediaRule.java)
+[19:04:40] [Server thread/INFO]: [OpenAudioMc] [info] Initializing account details
+[19:04:41] [Server thread/INFO]: [OpenAudioMc] [info] The server is empty! ignoring voice chat.
+[19:04:41] [Server thread/INFO]: [OpenAudioMc] [info] Loading aliases...
+[19:04:41] [Server thread/INFO]: [OpenAudioMc] [info] Loaded 0 aliases
+[19:04:41] [Server thread/INFO]: [OpenAudioMc] [info] Detected version type: LEGACY
+[19:04:41] [Server thread/INFO]: [OpenAudioMc] [info] Enabling the 1.12 speaker system
+[19:04:41] [Server thread/INFO]: [OpenAudioMc] [info] Hooking speakers attempt 1..
+[19:04:41] [Server thread/INFO]: [OpenAudioMc] [info] Starting redstone speaker tick task with interval 5 ticks
+[19:04:41] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for Playlist
+[19:04:41] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (playlists<->Playlist.java)
+[19:04:41] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for PlaylistEntry
+[19:04:41] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (playlist_entries<->PlaylistEntry.java)
+[19:04:41] [Server thread/INFO]: [OpenAudioMc] [info] Loaded 0 media chunks from file.
+[19:04:41] [Server thread/INFO]: [OpenAudioMc] [info] Loading static voice channels..
+[19:04:41] [Server thread/INFO]: [OpenAudioMc] [info] Created static channel: survival
+[19:04:41] [Server thread/INFO]: [OpenAudioMc] [info] Created static channel: off-topic
+[19:04:41] [Server thread/INFO]: [OpenAudioMc] [info] Created static channel: staff-chat
+[19:04:41] [Server thread/INFO]: [OpenAudioMc] [info] Created static channel: admin-chat
+[19:04:41] [Server thread/INFO]: [OpenAudioMc] [info] Loaded 4 static voice channels
+[19:04:41] [Server thread/INFO]: [OpenAudioMc] [info] Plugin WorldGuard is already enabled, running handler
+[19:04:41] [Server thread/INFO]: [OpenAudioMc] [info] Turns out you have WorldGuard installed! enabling regions and the region tasks..
+[19:04:41] [Server thread/INFO]: [OpenAudioMc] [info] Scanning 0 regions for duplicates (out of 0 total regions)
+[19:04:41] [Server thread/INFO]: [OpenAudioMc] [info] No duplicate regions found, skipping cleanup...
+[19:04:41] [Server thread/INFO]: [OpenAudioMc] [info] Starting and loading took 8071MS
+[19:04:41] [Server thread/INFO]: [ExecutableItems] Enabling ExecutableItems v7.25.8.7
+[19:04:41] [Server thread/INFO]: ================ ExecutableItems ================
+[19:04:41] [Server thread/WARN]: [ExecutableItems] No pack found in the folder __textures__
+[19:04:45] [Server thread/INFO]: ExecutableItems Amount of Executable Items configurations loaded: 19
+[19:04:45] [Server thread/INFO]: ExecutableItems Items with display conditions :  
+[19:04:45] [Server thread/INFO]: ================ ExecutableItems ================
+[19:04:45] [Server thread/INFO]: [SilkSpawners] Enabling SilkSpawners v8.3.0
+[19:04:45] [Server thread/INFO]: [SilkSpawners] WorldGuard was found and support is enabled
+[19:04:45] [Server thread/INFO]: [SilkSpawners] Mimic was not found and support is disabled
+[19:04:45] [Server thread/INFO]: [SilkSpawners] Loading support for v1_12_R1
+[19:04:45] [Server thread/INFO]: [SilkSpawners] AutoUpdater is enabled and now running.
+[19:04:45] [Server thread/INFO]: [SilkSpawners] BarAPI is disabled due to config setting.
+[19:04:45] [Server thread/INFO]: [EconomyShopGUI] Enabling EconomyShopGUI v6.14.4
+[19:04:45] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Using lang-en.yml as language file
+[19:04:45] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Completed loading 16 section configs from /sections/
+[19:04:45] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Completed loading 16 shop configs from /shops/
+[19:04:45] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Updating Shop settings...
+[19:04:45] [Server thread/INFO]: [EconomyShopGUI] [WARN]: Failed to load default economy provider with reason 'Could not find Vault', trying to automatically find supported economy provider
+[19:04:45] [Server thread/INFO]: [EconomyShopGUI] [WARN]: ===================================================
+[19:04:45] [Server thread/INFO]: [EconomyShopGUI] [WARN]:  
+[19:04:45] [Server thread/INFO]: [EconomyShopGUI] [WARN]: Failed to automatically load an available economy provider, this plugin requires one, disabling...
+[19:04:45] [Server thread/INFO]: [EconomyShopGUI] [WARN]: See a list of available economy providers on our wiki here: https://wiki.gpplugins.com/economyshopgui/file-configuration/config.yml#economy-provider
+[19:04:45] [Server thread/INFO]: [EconomyShopGUI] [WARN]:  
+[19:04:45] [Server thread/INFO]: [EconomyShopGUI] [WARN]: ===================================================
+[19:04:45] [Server thread/INFO]: [EconomyShopGUI] Disabling EconomyShopGUI v6.14.4
+[19:04:45] [Server thread/INFO]: Done (12.264s)! For help, type "help" or "?"
+[19:04:45] [Server thread/INFO]: Timings Reset
+[19:04:45] [Server thread/INFO]: [voicechat] Loading plugins
+[19:04:45] [Craft Scheduler Thread - 2/INFO]: &e[SCore] [SQLITE_ERROR] SQL error or missing database (no such column: true)
+[19:04:45] [Server thread/INFO]: [voicechat] Loaded 0 plugin(s)
+[19:04:45] [Server thread/INFO]: [voicechat] Initializing plugins
+[19:04:45] [Server thread/INFO]: [voicechat] Initialized 0 plugin(s)
+[19:04:45] [Server thread/WARN]: [voicechat] Running in offline mode - Voice chat encryption is not secure!
+[19:04:45] [Server thread/INFO]: [SilkSpawners] Result from AutoUpdater is: NO_UPDATE
+[19:04:45] [VoiceChatServerThread/INFO]: [voicechat] Voice chat server started at port 25565
+[19:04:45] [Craft Scheduler Thread - 2/INFO]: &e[SCore] [SQLITE_ERROR] SQL error or missing database (no such column: true)
+[19:05:22] [User Authenticator #1/INFO]: UUID of player n____r_boy is b7b77098-a8bd-3264-bf5c-766c6bbe18f8
+[19:05:22] [Server thread/INFO]: n____r_boy[/0:0:0:0:0:0:0:1%0:57428] logged in with entity id 64 at ([world]-58.5, 64.0, 35.5)
+[19:05:28] [Craft Scheduler Thread - 2/INFO]: [OpenAudioMc] [info] Attempting to login to voice chat...
+[19:05:29] [OaVoiceWorker/INFO]: [OpenAudioMc] [info] Voice chat connected!
+[19:05:41] [User Authenticator #1/INFO]: UUID of player ManePear is 75c58bd3-fc0d-3b2f-b287-7ef456b120b4
+[19:05:41] [Server thread/INFO]: ManePear[/0:0:0:0:0:0:0:1%0:56430] logged in with entity id 168 at ([world]-3340.3910311420477, 87.0, 5377.33823440764)
+[19:05:42] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:05:54] [Server thread/INFO]: n____r_boy lost connection: Disconnected
+[19:05:54] [Server thread/INFO]: [voicechat] Disconnecting client n____r_boy
+[19:05:54] [Server thread/INFO]: n____r_boy left the game
+[19:06:43] [User Authenticator #2/INFO]: UUID of player NCI053 is 56998b2e-21a2-3122-aff2-1a62e0c09cb5
+[19:06:43] [Server thread/INFO]: NCI053[/0:0:0:0:0:0:0:1%0:36558] logged in with entity id 870 at ([world]-59.5, 64.0, 26.5)
+[19:06:56] [Server thread/INFO]: ManePear issued server command: /tp NCI053 ManePear
+[19:06:56] [Server thread/INFO]: [ManePear: Teleported NCI053 to ManePear]
+[19:07:06] [Server thread/INFO]: ManePear issued server command: /gamemode s
+[19:07:06] [Server thread/INFO]: [ManePear: Set own game mode to Survival Mode]
+[19:07:08] [Server thread/INFO]: NCI053 lost connection: Disconnected
+[19:07:08] [Server thread/INFO]: [voicechat] Disconnecting client NCI053
+[19:07:08] [Server thread/INFO]: NCI053 left the game
+[19:07:28] [User Authenticator #2/INFO]: UUID of player NCI053 is 56998b2e-21a2-3122-aff2-1a62e0c09cb5
+[19:07:29] [Server thread/INFO]: NCI053[/0:0:0:0:0:0:0:1%0:41006] logged in with entity id 1899 at ([world]-3340.8386163457635, 216.0, 5381.366345370987)
+[19:07:34] [Server thread/INFO]: NCI053 lost connection: Disconnected
+[19:07:34] [Server thread/INFO]: [voicechat] Disconnecting client NCI053
+[19:07:34] [Server thread/INFO]: NCI053 left the game
+[19:07:40] [User Authenticator #2/INFO]: UUID of player NCI053 is 56998b2e-21a2-3122-aff2-1a62e0c09cb5
+[19:07:40] [Server thread/INFO]: NCI053[/0:0:0:0:0:0:0:1%0:46152] logged in with entity id 2132 at ([world]-3340.8386163457635, 216.0, 5381.366345370987)
+[19:08:43] [Server thread/INFO]: ManePear issued server command: /op NCI053
+[19:09:00] [Server thread/INFO]: Opped NCI053
+[19:09:11] [Server thread/INFO]: NCI053 has made the advancement [Cover Me With Diamonds]
+[19:09:36] [Server thread/INFO]: NCI053 has reached the goal [Sky's the Limit]
+[19:10:08] [Server thread/INFO]: ManePear issued server command: /give @a bed
+[19:10:15] [Server thread/INFO]: Given [White Bed] * 1 to ManePear
+[19:10:15] [Server thread/INFO]: Given [White Bed] * 1 to NCI053
+[19:10:25] [EventThread/INFO]: [OpenAudioMc] [info] The server closed the primary connection, but we were already aware of this. Ignoring.
+[19:10:27] [Server thread/INFO]: ManePear issued server command: /time set night
+[19:10:27] [Server thread/INFO]: [ManePear: Set the time to 13000]
+[19:10:28] [Server thread/INFO]: ManePear has made the advancement [Sweet dreams]
+[19:10:29] [Server thread/INFO]: NCI053 has made the advancement [Sweet dreams]
+[19:10:39] [Server thread/INFO]: ManePear issued server command: /spawnpoint
+[19:10:39] [Server thread/INFO]: [ManePear: Set ManePear's spawn point to (-3354, 87, 5381)]
+[19:10:44] [Server thread/INFO]: NCI053 issued server command: /spawnpoint
+[19:10:44] [Server thread/INFO]: [NCI053: Set NCI053's spawn point to (-3352, 87, 5383)]
+[19:12:21] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:12:25] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:12:29] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:12:29] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:12:29] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:12:29] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:12:29] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:12:29] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:12:29] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:12:29] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:12:29] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:12:29] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:12:29] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:12:54] [Server thread/ERROR]: Could not pass event PlayerDeathEvent to ExecutableItems v7.25.8.7
 java.lang.NoClassDefFoundError: org/bukkit/GameRule
 	at com.ssomar.executableitems.listeners.PlayerDeath.onPlayerDeathEvent(PlayerDeath.java:31) ~[?:?]
-	at com.destroystokyo.paper.event.executor.asm.generated.GeneratedEventExecutor228.execute(Unknown Source) ~[?:?]
+	at com.destroystokyo.paper.event.executor.asm.generated.GeneratedEventExecutor231.execute(Unknown Source) ~[?:?]
 	at org.bukkit.plugin.EventExecutor$2.execute(EventExecutor.java:70) ~[patched_1.12.2.jar:git-Paper-1620]
 	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
 	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
@@ -344,16 +368,11 @@ java.lang.NoClassDefFoundError: org/bukkit/GameRule
 	at net.minecraft.server.v1_12_R1.EntityLiving.damageEntity(EntityLiving.java:983) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.EntityHuman.damageEntity(EntityHuman.java:773) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.EntityPlayer.damageEntity(EntityPlayer.java:629) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.EntityLiving.killEntity(EntityLiving.java:136) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.CommandKill.execute(SourceFile:35) ~[patched_1.12.2.jar:git-Paper-1620]
-	at org.bukkit.craftbukkit.v1_12_R1.command.VanillaCommandWrapper.dispatchVanillaCommand(VanillaCommandWrapper.java:109) ~[patched_1.12.2.jar:git-Paper-1620]
-	at org.bukkit.craftbukkit.v1_12_R1.command.VanillaCommandWrapper.execute(VanillaCommandWrapper.java:38) ~[patched_1.12.2.jar:git-Paper-1620]
-	at org.bukkit.command.SimpleCommandMap.dispatch(SimpleCommandMap.java:152) ~[patched_1.12.2.jar:git-Paper-1620]
-	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.dispatchCommand(CraftServer.java:685) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.PlayerConnection.handleCommand(PlayerConnection.java:1492) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:1297) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.PacketPlayInChat.a(PacketPlayInChat.java:45) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.PacketPlayInChat.a(PacketPlayInChat.java:5) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.EntityHuman.attack(EntityHuman.java:1028) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.EntityPlayer.attack(EntityPlayer.java:1397) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:1724) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInUseEntity.a(PacketPlayInUseEntity.java:49) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInUseEntity.a(PacketPlayInUseEntity.java:6) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
 	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
 	at java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
@@ -368,14 +387,266 @@ Caused by: java.lang.ClassNotFoundException: org.bukkit.GameRule
 	at org.bukkit.plugin.java.PluginClassLoader.findClass(PluginClassLoader.java:104) ~[patched_1.12.2.jar:git-Paper-1620]
 	at java.lang.ClassLoader.loadClass(Unknown Source) ~[?:?]
 	at java.lang.ClassLoader.loadClass(Unknown Source) ~[?:?]
-	... 30 more
-[20:09:53] [Server thread/INFO]: ManePear fell out of the world
-[20:09:53] [Server thread/INFO]: [ManePear: Killed ManePear]
-[20:10:01] [Server thread/WARN]: Tried to over-fill a container
-[20:10:01] [Server thread/INFO]: ManePear issued server command: /lagg clear
-[20:10:17] [Server thread/INFO]: Set ManePear's game mode to Creative Mode
-[20:10:42] [Server thread/INFO]: Set ManePear's game mode to Survival Mode
-[20:11:07] [Server thread/WARN]: ManePear moved wrongly!
-[20:13:09] [Server thread/INFO]: ManePear lost connection: Disconnected
-[20:13:09] [Server thread/INFO]: [voicechat] Disconnecting client ManePear
-[20:13:09] [Server thread/INFO]: ManePear left the game
+	... 25 more
+[19:12:54] [Server thread/INFO]: NCI053 was slain by ManePear using [Mace]
+[19:14:07] [Server thread/ERROR]: Could not pass event PlayerDeathEvent to ExecutableItems v7.25.8.7
+java.lang.NoClassDefFoundError: org/bukkit/GameRule
+	at com.ssomar.executableitems.listeners.PlayerDeath.onPlayerDeathEvent(PlayerDeath.java:31) ~[?:?]
+	at com.destroystokyo.paper.event.executor.asm.generated.GeneratedEventExecutor231.execute(Unknown Source) ~[?:?]
+	at org.bukkit.plugin.EventExecutor$2.execute(EventExecutor.java:70) ~[patched_1.12.2.jar:git-Paper-1620]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.craftbukkit.v1_12_R1.event.CraftEventFactory.callPlayerDeathEvent(CraftEventFactory.java:422) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.EntityPlayer.die(EntityPlayer.java:463) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.EntityLiving.damageEntity(EntityLiving.java:983) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.EntityHuman.damageEntity(EntityHuman.java:773) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.EntityPlayer.damageEntity(EntityPlayer.java:629) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.EntityHuman.attack(EntityHuman.java:1028) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.EntityPlayer.attack(EntityPlayer.java:1397) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:1724) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInUseEntity.a(PacketPlayInUseEntity.java:49) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInUseEntity.a(PacketPlayInUseEntity.java:6) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at net.minecraft.server.v1_12_R1.SystemUtils.a(SourceFile:46) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:850) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:423) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:774) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:666) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+[19:14:07] [Server thread/INFO]: NCI053 was slain by ManePear using [Mace]
+[19:14:21] [Server thread/INFO]: NCI053 lost connection: Disconnected
+[19:14:21] [Server thread/INFO]: [voicechat] Disconnecting client NCI053
+[19:14:21] [Server thread/INFO]: NCI053 left the game
+[19:14:31] [User Authenticator #3/INFO]: UUID of player NCI053 is 56998b2e-21a2-3122-aff2-1a62e0c09cb5
+[19:14:31] [Server thread/INFO]: NCI053[/0:0:0:0:0:0:0:1%0:56544] logged in with entity id 9599 at ([world]-3343.3216324869577, 86.0, 5386.39266704682)
+[19:14:37] [Craft Scheduler Thread - 14/INFO]: [OpenAudioMc] [info] Attempting to login to voice chat...
+[19:14:37] [OaVoiceWorker/INFO]: [OpenAudioMc] [info] Voice chat connected!
+[19:19:35] [EventThread/INFO]: [OpenAudioMc] [info] The server closed the primary connection, but we were already aware of this. Ignoring.
+[19:20:57] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:25:34] [Server thread/ERROR]: Could not pass event PlayerDeathEvent to ExecutableItems v7.25.8.7
+java.lang.NoClassDefFoundError: org/bukkit/GameRule
+	at com.ssomar.executableitems.listeners.PlayerDeath.onPlayerDeathEvent(PlayerDeath.java:31) ~[?:?]
+	at com.destroystokyo.paper.event.executor.asm.generated.GeneratedEventExecutor231.execute(Unknown Source) ~[?:?]
+	at org.bukkit.plugin.EventExecutor$2.execute(EventExecutor.java:70) ~[patched_1.12.2.jar:git-Paper-1620]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.craftbukkit.v1_12_R1.event.CraftEventFactory.callPlayerDeathEvent(CraftEventFactory.java:422) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.EntityPlayer.die(EntityPlayer.java:463) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.EntityLiving.damageEntity(EntityLiving.java:983) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.EntityHuman.damageEntity(EntityHuman.java:773) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.EntityPlayer.damageEntity(EntityPlayer.java:629) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.EntityHuman.attack(EntityHuman.java:1028) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.EntityPlayer.attack(EntityPlayer.java:1397) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:1724) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInUseEntity.a(PacketPlayInUseEntity.java:49) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInUseEntity.a(PacketPlayInUseEntity.java:6) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at net.minecraft.server.v1_12_R1.SystemUtils.a(SourceFile:46) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:850) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:423) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:774) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:666) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+[19:25:34] [Server thread/INFO]: NCI053 was slain by ManePear using [Mace]
+[19:25:51] [Server thread/INFO]: NCI053 lost connection: Disconnected
+[19:25:51] [Server thread/INFO]: [voicechat] Disconnecting client NCI053
+[19:25:51] [Server thread/INFO]: NCI053 left the game
+[19:30:26] [Server thread/INFO]: ManePear issued server command: /gamemode c
+[19:30:26] [Server thread/INFO]: [ManePear: Set own game mode to Creative Mode]
+[19:45:32] [Server thread/INFO]: ManePear issued server command: /gamemode spectator
+[19:45:32] [Server thread/INFO]: [ManePear: Set own game mode to Spectator Mode]
+[19:45:56] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:45:56] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:45:56] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:45:56] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:45:56] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:45:56] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:45:56] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:45:56] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:45:58] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:45:58] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:45:58] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:45:58] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:45:58] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:45:58] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:45:58] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:45:58] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:45:58] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:45:58] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:45:58] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:45:58] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:45:58] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:46:16] [Server thread/INFO]: ManePear issued server command: /effect give @a night_vision
+[19:46:16] [Server thread/INFO]: [ManePear: Entity 'give' cannot be found]
+[19:46:28] [Server thread/INFO]: ManePear issued server command: /effect @a night_vision 99999
+[19:46:28] [Server thread/INFO]: [ManePear: Given Night Vision (ID 16) * 0 to ManePear for 99999 seconds]
+[19:46:34] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:46:34] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:46:35] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:46:35] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:46:36] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:46:36] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:46:36] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:46:36] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:46:36] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:46:36] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:46:37] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:46:37] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:46:37] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:46:38] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:46:38] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:46:38] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:46:40] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:46:40] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:46:40] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:46:40] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:46:40] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:46:40] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:46:40] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:46:40] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:46:41] [Server thread/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:46:47] [Server thread/INFO]: ManePear issued server command: /gamemode s
+[19:46:47] [Server thread/INFO]: [ManePear: Set own game mode to Survival Mode]
+[19:46:52] [Server thread/INFO]: ManePear issued server command: /gamemide sp
+[19:46:55] [Server thread/ERROR]: Could not pass event PlayerDeathEvent to ExecutableItems v7.25.8.7
+java.lang.NoClassDefFoundError: org/bukkit/GameRule
+	at com.ssomar.executableitems.listeners.PlayerDeath.onPlayerDeathEvent(PlayerDeath.java:31) ~[?:?]
+	at com.destroystokyo.paper.event.executor.asm.generated.GeneratedEventExecutor231.execute(Unknown Source) ~[?:?]
+	at org.bukkit.plugin.EventExecutor$2.execute(EventExecutor.java:70) ~[patched_1.12.2.jar:git-Paper-1620]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.craftbukkit.v1_12_R1.event.CraftEventFactory.callPlayerDeathEvent(CraftEventFactory.java:422) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.EntityPlayer.die(EntityPlayer.java:463) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.EntityLiving.damageEntity(EntityLiving.java:983) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.EntityHuman.damageEntity(EntityHuman.java:773) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.EntityPlayer.damageEntity(EntityPlayer.java:629) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.EntityLiving.ac(EntityLiving.java:1523) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.Entity.kill(Entity.java:573) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.Entity.checkAndDoHeightDamage(Entity.java:512) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.Entity.Y(Entity.java:494) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.EntityLiving.Y(EntityLiving.java:207) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.Entity.B_(Entity.java:356) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.EntityLiving.B_(EntityLiving.java:1945) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.EntityHuman.B_(EntityHuman.java:146) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.EntityPlayer.playerTick(EntityPlayer.java:343) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.e(PlayerConnection.java:145) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.NetworkManager.a(NetworkManager.java:273) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.ServerConnection.c(ServerConnection.java:150) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:423) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:774) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:666) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+[19:46:55] [Server thread/INFO]: ManePear fell out of the world
+[19:47:06] [Server thread/INFO]: ManePear issued server command: /gamemode sp
+[19:47:06] [Server thread/INFO]: [ManePear: Set own game mode to Spectator Mode]
+[19:47:13] [Server thread/INFO]: ManePear issued server command: /gamemode s
+[19:47:13] [Server thread/INFO]: [ManePear: Set own game mode to Survival Mode]
+[19:47:17] [Server thread/INFO]: ManePear issued server command: /gamemode sp
+[19:47:17] [Server thread/INFO]: [ManePear: Set own game mode to Spectator Mode]
+[19:47:38] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:38] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:38] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:38] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:38] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:38] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:42] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:42] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:42] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:42] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:42] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:42] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:42] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:42] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:43] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:43] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:44] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:44] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:44] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:44] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:44] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:44] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:44] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:44] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:44] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:44] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:44] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:44] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:45] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:45] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:45] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:46] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:46] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:46] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:46] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:46] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:46] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:46] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:46] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:46] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:46] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:46] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:46] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:46] [Chunk I/O Executor Thread-1/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:46] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:47] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:47] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:47] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:47] [Chunk I/O Executor Thread-2/WARN]: Could not set level chunk heightmap, array length is 0 instead of 256
+[19:47:59] [Server thread/INFO]: ManePear issued server command: /gamemode s
+[19:47:59] [Server thread/INFO]: [ManePear: Set own game mode to Survival Mode]
+[19:48:01] [Server thread/INFO]: ManePear issued server command: /gamemode sp
+[19:48:01] [Server thread/INFO]: [ManePear: Set own game mode to Spectator Mode]
+[19:48:07] [Server thread/INFO]: ManePear issued server command: /gamemode c
+[19:48:07] [Server thread/INFO]: [ManePear: Set own game mode to Creative Mode]
+[19:49:01] [Server thread/INFO]: ManePear lost connection: Disconnected
+[19:49:01] [Server thread/INFO]: [voicechat] Disconnecting client ManePear
+[19:49:01] [Server thread/INFO]: ManePear left the game
+[19:49:07] [Server thread/INFO]: Stopping the server
+[19:49:07] [Server thread/INFO]: Stopping server
+[19:49:07] [Server thread/INFO]: [SilkSpawners] Disabling SilkSpawners v8.3.0
+[19:49:07] [Server thread/INFO]: [ExecutableItems] Disabling ExecutableItems v7.25.8.7
+[19:49:07] [Server thread/INFO]: [OpenAudioMc] Disabling OpenAudioMc v6.10.14
+[19:49:07] [Server thread/INFO]: [OpenAudioMc] [info] Shutting down
+[19:49:07] [Server thread/INFO]: [OpenAudioMc] [info] Saving world cache...
+[19:49:07] [Server thread/INFO]: [OpenAudioMc] [info] Saved 0 media chunks to db.
+[19:49:07] [Server thread/INFO]: [OpenAudioMc] [info] Stopped OpenAudioMc. Goodbye.
+[19:49:07] [Server thread/INFO]: [SCore] Disabling SCore v5.25.8.7
+[19:49:07] [Server thread/INFO]: SCore Save UsagePerDay....
+[19:49:07] [Server thread/INFO]: SCore Save UsagePerDay done !
+[19:49:07] [Server thread/INFO]: SCore Save Commands...
+[19:49:07] [Server thread/INFO]: SCore Save Commands done !
+[19:49:07] [Server thread/INFO]: SCore Save Cooldowns...
+[19:49:07] [Server thread/INFO]: SCore 0 cooldowns saved
+[19:49:07] [Server thread/INFO]: SCore Save Cooldowns done !
+[19:49:07] [Server thread/INFO]: SCore Run delayed saving tasks...
+[19:49:07] [Server thread/INFO]: SCore Run delayed saving tasks done !
+[19:49:07] [Server thread/INFO]: SCore Clear scheduled tasks...
+[19:49:07] [Server thread/INFO]: SCore Clear scheduled tasks done !
+[19:49:07] [Server thread/INFO]: [WorldGuard] Disabling WorldGuard v6.2.1;84bc322
+[19:49:07] [Server thread/INFO]: [WorldGuard] Shutting down executor and waiting for any pending tasks...
+[19:49:07] [Server thread/INFO]: [HitFreeze] Disabling HitFreeze v1.0
+[19:49:07] [Server thread/INFO]: [ProBlockedCommands] Disabling ProBlockedCommands v1.9
+[19:49:07] [Server thread/INFO]: [NBTAPI] Disabling NBTAPI v2.15.1
+[19:49:07] [Server thread/INFO]: [PlayerKits2] Disabling PlayerKits2 v1.18.4
+[19:49:07] [Server thread/INFO]: [PlayerKits²] Has been disabled! Version: 1.18.4
+[19:49:07] [Server thread/INFO]: [CrackShot] Disabling CrackShot v0.98.13
+[19:49:07] [Server thread/INFO]: [ClearLag] Disabling ClearLag v3.2.2
+[19:49:07] [Server thread/INFO]: [ClearLag] Clearlag is now disabled!
+[19:49:07] [Server thread/INFO]: [DoubleJump] Disabling DoubleJump v1.0
+[19:49:07] [Server thread/INFO]: [WorldEdit] Disabling WorldEdit v6.1.9;caf0ad9
+[19:49:07] [Server thread/INFO]: [voicechat] Disabling voicechat v2.5.36
+[19:49:07] [Server thread/INFO]: [BlockedCmds] Disabling BlockedCmds v2.1.4
+[19:49:07] [Server thread/INFO]: [LegacyTools] Disabling LegacyTools v0.1-BETA
+[19:49:07] [Server thread/INFO]: Saving players
+[19:49:07] [Server thread/INFO]: Saving worlds
+[19:49:07] [Server thread/INFO]: Saving chunks for level 'world'/overworld
+[19:49:07] [Server thread/INFO]: Saving chunks for level 'world_nether'/the_nether
+[19:49:07] [Server thread/INFO]: Saving chunks for level 'world_the_end'/the_end
